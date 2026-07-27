@@ -6,57 +6,52 @@ export default function Home() {
         display: "flex",
         justifyContent: "center",
         alignItems: "center",
-        background:
-          "linear-gradient(135deg,#0f172a 0%,#1e3a8a 50%,#2563eb 100%)",
-        color: "#fff",
         textAlign: "center",
-        padding: "80px 24px",
+        padding: "0 24px",
+        background:
+          "linear-gradient(135deg,#0f172a,#1e293b,#334155)",
+        color: "#ffffff",
       }}
     >
-      <div style={{ maxWidth: "900px" }}>
-        <p
-          style={{
-            letterSpacing: "4px",
-            textTransform: "uppercase",
-            color: "#93c5fd",
-            fontWeight: "600",
-          }}
-        >
-          Welcome to Audi's Clan
-        </p>
-
+      <div>
         <h1
           style={{
-            fontSize: "64px",
-            margin: "20px 0",
-            lineHeight: "1.1",
+            fontSize: "56px",
+            marginBottom: "20px",
           }}
         >
-          Transforming Properties
-          <br />
-          Into Valuable Assets
+          Audi's Clan
         </h1>
+
+        <h2
+          style={{
+            fontSize: "28px",
+            fontWeight: "400",
+            marginBottom: "18px",
+          }}
+        >
+          Transforming Properties Into Valuable Assets
+        </h2>
 
         <p
           style={{
-            fontSize: "20px",
-            opacity: 0.9,
-            lineHeight: "1.8",
+            fontSize: "18px",
+            opacity: 0.85,
             marginBottom: "40px",
           }}
         >
-          Hospitality • Property • Investment • Homestay • Cabin
+          Hospitality • Property • Investment
         </p>
 
         <button
           style={{
-            padding: "18px 42px",
-            background: "#ffffff",
-            color: "#1e3a8a",
+            padding: "16px 34px",
+            borderRadius: "8px",
             border: "none",
-            borderRadius: "40px",
+            background: "#f59e0b",
+            color: "#ffffff",
             fontSize: "16px",
-            fontWeight: "700",
+            fontWeight: "600",
             cursor: "pointer",
           }}
         >
