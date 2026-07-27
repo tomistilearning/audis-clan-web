@@ -22,9 +22,9 @@ export default function Navbar() {
         <Link to="/">Home</Link>
 <Link to="/about">About</Link>
 <Link to="/services">Services</Link>
-<Link to="/">Portfolio</Link>
-<Link to="/">Contact</Link>
-      </div>
-    </nav>
+<Link to="/portfolio">Portfolio</Link>
+<Link to="/contact">Contact</Link>
+</div>
+</nav>
   );
 }
