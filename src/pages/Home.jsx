@@ -1,5 +1,6 @@
 export default function Home() {
   return (
+    <>
     <section
       style={{
         minHeight: "90vh",
@@ -58,6 +59,85 @@ export default function Home() {
           Explore Our Business
         </button>
       </div>
-    </section>
+        </section>
+
+<section
+  style={{
+    padding: "100px 60px",
+    background: "#f8fafc",
+  }}
+>
+  <h2
+    style={{
+      textAlign: "center",
+      fontSize: "40px",
+      marginBottom: "60px",
+    }}
+  >
+    Our Business
+  </h2>
+
+<div
+  style={{
+    display: "flex",
+    gap: "30px",
+    justifyContent: "center",
+    flexWrap: "wrap",
+  }}
+>
+
+  <div
+    style={{
+      width: "300px",
+      background: "#ffffff",
+      padding: "30px",
+      borderRadius: "12px",
+      boxShadow: "0 10px 30px rgba(0,0,0,0.08)",
+    }}
+  >
+    <h3>Hospitality</h3>
+
+    <p>
+      Premium hospitality management with exceptional guest experiences.
+    </p>
+  </div>
+
+  <div
+  style={{
+    width: "300px",
+    background: "#ffffff",
+    padding: "30px",
+    borderRadius: "12px",
+    boxShadow: "0 10px 30px rgba(0,0,0,0.08)",
+  }}
+>
+  <h3>Property</h3>
+
+  <p>
+    Strategic property development and asset optimization.
+  </p>
+</div>
+
+  <div
+  style={{
+    width: "300px",
+    background: "#ffffff",
+    padding: "30px",
+    borderRadius: "12px",
+    boxShadow: "0 10px 30px rgba(0,0,0,0.08)",
+  }}
+>
+  <h3>Investment</h3>
+
+  <p>
+    Creating sustainable investment opportunities for long-term growth.
+  </p>
+</div>
+
+</div>
+
+</section>
+
+  </>
   );
 }
