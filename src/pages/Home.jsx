@@ -2,57 +2,67 @@ export default function Home() {
   return (
     <section
       style={{
-        minHeight:"80vh",
-        display:"flex",
-        flexDirection:"column",
-        justifyContent:"center",
-        alignItems:"center",
-        textAlign:"center",
-        padding:"40px"
+        minHeight: "90vh",
+        display: "flex",
+        justifyContent: "center",
+        alignItems: "center",
+        background:
+          "linear-gradient(135deg,#0f172a 0%,#1e3a8a 50%,#2563eb 100%)",
+        color: "#fff",
+        textAlign: "center",
+        padding: "80px 24px",
       }}
     >
+      <div style={{ maxWidth: "900px" }}>
+        <p
+          style={{
+            letterSpacing: "4px",
+            textTransform: "uppercase",
+            color: "#93c5fd",
+            fontWeight: "600",
+          }}
+        >
+          Welcome to Audi's Clan
+        </p>
 
-      <h1
-        style={{
-          fontSize:"56px",
-          marginBottom:"20px"
-        }}
-      >
-        Audi's Clan
-      </h1>
+        <h1
+          style={{
+            fontSize: "64px",
+            margin: "20px 0",
+            lineHeight: "1.1",
+          }}
+        >
+          Transforming Properties
+          <br />
+          Into Valuable Assets
+        </h1>
 
-      <h2
-        style={{
-          maxWidth:"800px",
-          marginBottom:"25px",
-          fontWeight:"400"
-        }}
-      >
-        Transforming Properties Into Valuable Assets
-      </h2>
+        <p
+          style={{
+            fontSize: "20px",
+            opacity: 0.9,
+            lineHeight: "1.8",
+            marginBottom: "40px",
+          }}
+        >
+          Hospitality • Property • Investment • Homestay • Cabin
+        </p>
 
-      <p
-        style={{
-          marginBottom:"35px",
-          color:"#666"
-        }}
-      >
-        Hospitality • Property • Investment
-      </p>
-
-      <button
-        style={{
-          background:"#111",
-          color:"#fff",
-          padding:"15px 30px",
-          border:"none",
-          borderRadius:"8px",
-          fontSize:"16px"
-        }}
-      >
-        Explore Our Business
-      </button>
-
+        <button
+          style={{
+            padding: "18px 42px",
+            background: "#ffffff",
+            color: "#1e3a8a",
+            border: "none",
+            borderRadius: "40px",
+            fontSize: "16px",
+            fontWeight: "700",
+            cursor: "pointer",
+          }}
+        >
+          Explore Our Business
+        </button>
+      </div>
     </section>
   );
 }
