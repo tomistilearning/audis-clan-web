@@ -19,11 +19,11 @@ export default function Navbar() {
           gap: "20px"
         }}
       >
-        <span>Home</span>
-        <span>About</span>
-        <span>Services</span>
-        <span>Portfolio</span>
-        <span>Contact</span>
+        <Link to="/">Home</Link>
+<Link to="/about">About</Link>
+<Link to="/services">Services</Link>
+<Link to="/">Portfolio</Link>
+<Link to="/">Contact</Link>
       </div>
     </nav>
   );
