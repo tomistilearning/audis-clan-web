@@ -1,17 +1,10 @@
-import Navbar from "./components/Navbar";
+import Layout from "./layout/Layout";
+import Home from "./pages/Home";
 
 export default function App() {
   return (
-    <>
-      <Navbar />
-
-      <main>
-        <h1>Audi's Clan</h1>
-
-        <p>
-          Transforming Properties Into Valuable Assets
-        </p>
-      </main>
-    </>
+    <Layout>
+      <Home />
+    </Layout>
   );
 }
