@@ -31,6 +31,43 @@ export default function About() {
   property development, and long-term investment opportunities across
   Indonesia.
 </p>
+        <div
+  style={{
+    display: "flex",
+    gap: "40px",
+    marginTop: "40px",
+    flexWrap: "wrap",
+  }}
+>
+         <div
+  style={{
+    flex: "2",
+  }}
+>
+  <h3>Our Vision</h3>
+
+  <p>
+    To become Indonesia's trusted hospitality and property investment
+    company.
+  </p>
+</div> 
+          <div
+  style={{
+    flex: "1",
+    background: "#f8fafc",
+    padding: "24px",
+    borderRadius: "12px",
+  }}
+>
+  <h3>Company Highlights</h3>
+
+  <ul>
+    <li>Hospitality Management</li>
+    <li>Property Development</li>
+    <li>Investment Opportunities</li>
+    <li>Professional Team</li>
+  </ul>
+</div>
       </div>
     </section>
   );
