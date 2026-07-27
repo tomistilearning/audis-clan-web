@@ -7,14 +7,16 @@ export default function Navbar() {
         justifyContent: "space-between",
         alignItems: "center",
         padding: "24px 60px",
-        background: "#ffffff",
+        background: "rgba(15,23,42,0.92)",
         position: "sticky",
         top: 0,
         borderBottom: "1px solid #e5e5e5",
         zIndex: 999
       }}
     >
-      <strong>Audi's Clan</strong>
+      <strong style={{ color: "#ffffff" }}>
+  Audi's Clan
+</strong>
 
       <div
         style={{
@@ -23,11 +25,51 @@ export default function Navbar() {
           fontWeight: "600"
         }}
       >
-        <Link to="/">Home</Link>
-<Link to="/about">About</Link>
-<Link to="/services">Services</Link>
-<Link to="/portfolio">Portfolio</Link>
-<Link to="/contact">Contact</Link>
+        <Link
+  to="/"
+  style={{
+    color: "#ffffff",
+    textDecoration: "none",
+  }}
+>
+  Home
+</Link>
+<Link
+  to="/about"
+  style={{
+    color: "#ffffff",
+    textDecoration: "none",
+  }}
+>
+  About
+</Link>
+<Link
+  to="/services"
+  style={{
+    color: "#ffffff",
+    textDecoration: "none",
+  }}
+>
+  Services
+</Link>
+<Link
+  to="/portfolio"
+  style={{
+    color: "#ffffff",
+    textDecoration: "none",
+  }}
+>
+  Portfolio
+</Link>
+<Link
+  to="/contact"
+  style={{
+    color: "#ffffff",
+    textDecoration: "none",
+  }}
+>
+  Contact
+</Link>
 </div>
 </nav>
   );
