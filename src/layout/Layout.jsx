@@ -1,8 +1,7 @@
-import { Outlet } from "react-router-dom";
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 
-export default function Layout() {
+export default function Layout({ children }) {
   return (
     <div
       style={{
@@ -19,7 +18,7 @@ export default function Layout() {
           flex: 1,
         }}
       >
-        <Outlet />
+        {children}
       </main>
 
       <Footer />
