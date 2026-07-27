@@ -18,9 +18,9 @@ export default function App() {
         <Route path="/about" element={<About />} />
         <Route path="/services" element={<Services />} />
         <Route path="/portfolio" element={<Portfolio />} />
-<Route path="/homestay" element={<Homestay />} />
-<Route path="/cabin" element={<Cabin />} />
-<Route path="/contact" element={<Contact />} />
+        <Route path="/homestay" element={<Homestay />} />
+        <Route path="/cabin" element={<Cabin />} />
+        <Route path="/contact" element={<Contact />} />
       </Routes>
     </Layout>
   );
