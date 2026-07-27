@@ -1,143 +1,130 @@
 export default function Home() {
   return (
     <>
-    <section
-      style={{
-        minHeight: "90vh",
-        display: "flex",
-        justifyContent: "center",
-        alignItems: "center",
-        textAlign: "center",
-        padding: "0 24px",
-        background:
-          "linear-gradient(135deg,#0f172a,#1e293b,#334155)",
-        color: "#ffffff",
-      }}
-    >
-      <div>
-        <h1
+      <section
+        style={{
+          background:
+            "linear-gradient(135deg,#0f172a 0%,#1e293b 100%)",
+          color: "#fff",
+          padding: "120px 40px",
+        }}
+      >
+        <div
           style={{
-            fontSize: "56px",
-            marginBottom: "20px",
+            maxWidth: "1200px",
+            margin: "0 auto",
           }}
         >
-          Audi's Clan
-        </h1>
+          <span
+            style={{
+              color: "#fbbf24",
+              fontWeight: "700",
+              letterSpacing: "2px",
+            }}
+          >
+            THE AUDI'S CLAN JOGJA
+          </span>
 
-        <h2
+          <h1
+            style={{
+              fontSize: "64px",
+              marginTop: "20px",
+              lineHeight: "1.1",
+              maxWidth: "800px",
+            }}
+          >
+            Property & Hospitality
+          </h1>
+
+          <p
+            style={{
+              fontSize: "24px",
+              color: "#cbd5e1",
+              maxWidth: "780px",
+              marginTop: "30px",
+              lineHeight: "1.7",
+            }}
+          >
+            We Manage, Sell, Rent,
+            Revitalize and Care.
+            Turning unproductive sites
+            into high-yield property assets.
+          </p>
+
+          <div
+            style={{
+              display: "flex",
+              gap: "20px",
+              marginTop: "50px",
+              flexWrap: "wrap",
+            }}
+          >
+            <a
+              href="/portfolio"
+              style={{
+                background: "#fbbf24",
+                color: "#111827",
+                textDecoration: "none",
+                padding: "16px 34px",
+                borderRadius: "8px",
+                fontWeight: "700",
+              }}
+            >
+              Explore Portfolio
+            </a>
+
+            <a
+              href="/contact"
+              style={{
+                border: "2px solid white",
+                color: "white",
+                textDecoration: "none",
+                padding: "16px 34px",
+                borderRadius: "8px",
+                fontWeight: "700",
+              }}
+            >
+              Contact Us
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section
+        style={{
+          padding: "100px 40px",
+          background: "#fff",
+        }}
+      >
+        <div
           style={{
-            fontSize: "28px",
-            fontWeight: "400",
-            marginBottom: "18px",
+            maxWidth: "1200px",
+            margin: "0 auto",
           }}
         >
-          Transforming Properties Into Valuable Assets
-        </h2>
+          <h2
+            style={{
+              fontSize: "42px",
+              marginBottom: "25px",
+            }}
+          >
+            About Audi's Clan
+          </h2>
 
-        <p
-          style={{
-            fontSize: "18px",
-            opacity: 0.85,
-            marginBottom: "40px",
-          }}
-        >
-          Hospitality • Property • Investment
-        </p>
-
-        <button
-          style={{
-            padding: "16px 34px",
-            borderRadius: "8px",
-            border: "none",
-            background: "#f59e0b",
-            color: "#ffffff",
-            fontSize: "16px",
-            fontWeight: "600",
-            cursor: "pointer",
-          }}
-        >
-          Explore Our Business
-        </button>
-      </div>
-        </section>
-
-<section
-  style={{
-    padding: "100px 60px",
-    background: "#f8fafc",
-  }}
->
-  <h2
-    style={{
-      textAlign: "center",
-      fontSize: "40px",
-      marginBottom: "60px",
-    }}
-  >
-    Our Business
-  </h2>
-
-<div
-  style={{
-    display: "flex",
-    gap: "30px",
-    justifyContent: "center",
-    flexWrap: "wrap",
-  }}
->
-
-  <div
-    style={{
-      width: "300px",
-      background: "#ffffff",
-      padding: "30px",
-      borderRadius: "12px",
-      boxShadow: "0 10px 30px rgba(0,0,0,0.08)",
-    }}
-  >
-    <h3>Hospitality</h3>
-
-    <p>
-      Premium hospitality management with exceptional guest experiences.
-    </p>
-  </div>
-
-  <div
-  style={{
-    width: "300px",
-    background: "#ffffff",
-    padding: "30px",
-    borderRadius: "12px",
-    boxShadow: "0 10px 30px rgba(0,0,0,0.08)",
-  }}
->
-  <h3>Property</h3>
-
-  <p>
-    Strategic property development and asset optimization.
-  </p>
-</div>
-
-  <div
-  style={{
-    width: "300px",
-    background: "#ffffff",
-    padding: "30px",
-    borderRadius: "12px",
-    boxShadow: "0 10px 30px rgba(0,0,0,0.08)",
-  }}
->
-  <h3>Investment</h3>
-
-  <p>
-    Creating sustainable investment opportunities for long-term growth.
-  </p>
-</div>
-
-</div>
-
-</section>
-
-  </>
+          <p
+            style={{
+              fontSize: "21px",
+              lineHeight: "1.9",
+              color: "#555",
+            }}
+          >
+            Audi's Clan is a premier investment-driven
+            property asset management company
+            specializing in hospitality and real estate
+            transformation across Indonesia.
+          </p>
+        </div>
+      </section>
+    </>
   );
 }
