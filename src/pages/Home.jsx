@@ -4,7 +4,7 @@ export default function Home() {
       <section
         style={{
           background:
-            "linear-gradient(135deg,#0f172a 0%,#1e293b 100%)",
+            "linear-gradient(135deg, #0f172a 0%, #1e293b 100%)",
           color: "#fff",
           padding: "120px 40px",
         }}
@@ -17,9 +17,10 @@ export default function Home() {
         >
           <span
             style={{
-              color: "#fbbf24",
+              color: "#d4af37",
               fontWeight: "700",
               letterSpacing: "2px",
+              fontSize: "14px",
             }}
           >
             THE AUDI'S CLAN JOGJA
@@ -29,26 +30,28 @@ export default function Home() {
             style={{
               fontSize: "64px",
               marginTop: "20px",
+              marginBottom: "30px",
               lineHeight: "1.1",
-              maxWidth: "800px",
+              maxWidth: "850px",
             }}
           >
-            Property & Hospitality
+            Property &
+            <span style={{ color: "#d4af37" }}> Hospitality </span>
+            Investment
           </h1>
 
           <p
             style={{
               fontSize: "24px",
               color: "#cbd5e1",
-              maxWidth: "780px",
-              marginTop: "30px",
-              lineHeight: "1.7",
+              maxWidth: "760px",
+              lineHeight: "1.8",
             }}
           >
-            We Manage, Sell, Rent,
-            Revitalize and Care.
-            Turning unproductive sites
-            into high-yield property assets.
+            We Manage, Sell, Rent, Revitalize and Care.
+            Transforming underutilized properties into
+            premium hospitality and high-yield investment
+            assets across Indonesia.
           </p>
 
           <div
@@ -62,12 +65,12 @@ export default function Home() {
             <a
               href="/portfolio"
               style={{
-                background: "#fbbf24",
+                background: "#d4af37",
                 color: "#111827",
-                textDecoration: "none",
                 padding: "16px 34px",
                 borderRadius: "8px",
                 fontWeight: "700",
+                textDecoration: "none",
               }}
             >
               Explore Portfolio
@@ -78,10 +81,10 @@ export default function Home() {
               style={{
                 border: "2px solid white",
                 color: "white",
-                textDecoration: "none",
                 padding: "16px 34px",
                 borderRadius: "8px",
                 fontWeight: "700",
+                textDecoration: "none",
               }}
             >
               Contact Us
@@ -89,11 +92,10 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <section
+            <section
         style={{
           padding: "100px 40px",
-          background: "#fff",
+          background: "#ffffff",
         }}
       >
         <div
@@ -106,6 +108,7 @@ export default function Home() {
             style={{
               fontSize: "42px",
               marginBottom: "25px",
+              color: "#111827",
             }}
           >
             About Audi's Clan
@@ -116,12 +119,15 @@ export default function Home() {
               fontSize: "21px",
               lineHeight: "1.9",
               color: "#555",
+              maxWidth: "900px",
             }}
           >
-            Audi's Clan is a premier investment-driven
-            property asset management company
-            specializing in hospitality and real estate
-            transformation across Indonesia.
+            Audi's Clan is a premier investment-driven property asset
+            management company specializing in hospitality, real estate,
+            and long-term investment opportunities. We transform
+            underutilized properties into sustainable, high-performing
+            assets through strategic management, operational excellence,
+            and innovative development.
           </p>
         </div>
       </section>
