@@ -6,9 +6,12 @@ export default function Navbar() {
         display: "flex",
         justifyContent: "space-between",
         alignItems: "center",
-        padding: "20px 40px",
+        padding: "24px 60px",
         background: "#ffffff",
-        borderBottom: "1px solid #ddd"
+        position: "sticky",
+        top: 0,
+        borderBottom: "1px solid #e5e5e5",
+        zIndex: 999
       }}
     >
       <strong>Audi's Clan</strong>
@@ -16,7 +19,8 @@ export default function Navbar() {
       <div
         style={{
           display: "flex",
-          gap: "20px"
+          gap: "32px"
+          fontWeight: "600"
         }}
       >
         <Link to="/">Home</Link>
