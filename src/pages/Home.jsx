@@ -1,17 +1,25 @@
+import { Link } from "react-router-dom";
+
 export default function Home() {
   return (
     <>
       <section
         style={{
-          background:
-            "linear-gradient(135deg, #0f172a 0%, #1e293b 100%)",
-          color: "#fff",
-          padding: "120px 40px",
+          minHeight: "100vh",
+          display: "flex",
+          alignItems: "center",
+          backgroundImage:
+            "linear-gradient(rgba(10,18,36,.78), rgba(10,18,36,.78)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=80')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          color: "#ffffff",
+          padding: "80px 40px",
         }}
       >
         <div
           style={{
-            maxWidth: "1200px",
+            maxWidth: "1280px",
+            width: "100%",
             margin: "0 auto",
           }}
         >
@@ -19,7 +27,7 @@ export default function Home() {
             style={{
               color: "#d4af37",
               fontWeight: "700",
-              letterSpacing: "2px",
+              letterSpacing: "3px",
               fontSize: "14px",
             }}
           >
@@ -28,23 +36,26 @@ export default function Home() {
 
           <h1
             style={{
-              fontSize: "64px",
-              marginTop: "20px",
-              marginBottom: "30px",
+              fontSize: "72px",
               lineHeight: "1.1",
-              maxWidth: "850px",
+              marginTop: "20px",
+              marginBottom: "28px",
+              maxWidth: "820px",
             }}
           >
             Property &
-            <span style={{ color: "#d4af37" }}> Hospitality </span>
+            <span style={{ color: "#d4af37" }}>
+              {" "}
+              Hospitality{" "}
+            </span>
             Investment
           </h1>
 
           <p
             style={{
-              fontSize: "24px",
-              color: "#cbd5e1",
-              maxWidth: "760px",
+              fontSize: "23px",
+              color: "#d6dbe6",
+              maxWidth: "720px",
               lineHeight: "1.8",
             }}
           >
@@ -57,80 +68,74 @@ export default function Home() {
           <div
             style={{
               display: "flex",
-              gap: "20px",
+              gap: "18px",
               marginTop: "50px",
               flexWrap: "wrap",
             }}
           >
-            <a
-              href="/portfolio"
+            <Link
+              to="/portfolio"
               style={{
                 background: "#d4af37",
                 color: "#111827",
                 padding: "16px 34px",
-                borderRadius: "8px",
-                fontWeight: "700",
+                borderRadius: "10px",
                 textDecoration: "none",
+                fontWeight: "700",
               }}
             >
               Explore Portfolio
-            </a>
+            </Link>
 
-            <a
-              href="/contact"
+            <Link
+              to="/contact"
               style={{
-                border: "2px solid white",
-                color: "white",
+                border: "2px solid #d4af37",
+                color: "#d4af37",
                 padding: "16px 34px",
-                borderRadius: "8px",
-                fontWeight: "700",
+                borderRadius: "10px",
                 textDecoration: "none",
+                fontWeight: "700",
               }}
             >
               Contact Us
-            </a>
+            </Link>
           </div>
-        </div>
-      </section>
-            <section
-        style={{
-          padding: "100px 40px",
-          background: "#ffffff",
-        }}
-      >
-        <div
-          style={{
-            maxWidth: "1200px",
-            margin: "0 auto",
-          }}
-        >
-          <h2
-            style={{
-              fontSize: "42px",
-              marginBottom: "25px",
-              color: "#111827",
-            }}
-          >
-            About Audi's Clan
-          </h2>
 
-          <p
+          <div
             style={{
-              fontSize: "21px",
-              lineHeight: "1.9",
-              color: "#555",
-              maxWidth: "900px",
+              display: "flex",
+              gap: "60px",
+              marginTop: "80px",
+              flexWrap: "wrap",
             }}
           >
-            Audi's Clan is a premier investment-driven property asset
-            management company specializing in hospitality, real estate,
-            and long-term investment opportunities. We transform
-            underutilized properties into sustainable, high-performing
-            assets through strategic management, operational excellence,
-            and innovative development.
-          </p>
-        </div>
-      </section>
-    </>
-  );
-}
+            <div>
+              <h2
+                style={{
+                  color: "#d4af37",
+                  fontSize: "42px",
+                }}
+              >
+                10+
+              </h2>
+
+              <p>Managed Properties</p>
+            </div>
+
+            <div>
+              <h2
+                style={{
+                  color: "#d4af37",
+                  fontSize: "42px",
+                }}
+              >
+                5
+              </h2>
+
+              <p>Core Services</p>
+            </div>
+
+            <div>
+              <h2
+               
