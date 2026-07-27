@@ -19,7 +19,7 @@ export default function Navbar() {
       <div
         style={{
           display: "flex",
-          gap: "32px"
+          gap: "32px",
           fontWeight: "600"
         }}
       >
