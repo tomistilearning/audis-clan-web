@@ -491,6 +491,166 @@ export default function Home() {
           </div>
         </div>
       </section>
+            <section
+        style={{
+          background: "#ffffff",
+          padding: "100px 40px",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "1200px",
+            margin: "0 auto",
+            display: "grid",
+            gridTemplateColumns:
+              "repeat(auto-fit,minmax(340px,1fr))",
+            gap: "60px",
+            alignItems: "center",
+          }}
+        >
+          <div
+            style={{
+              borderRadius: "24px",
+              overflow: "hidden",
+              boxShadow: "0 20px 60px rgba(0,0,0,.15)",
+            }}
+          >
+            <img
+              src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80"
+              alt="Audi's Cabin"
+              style={{
+                width: "100%",
+                height: "480px",
+                objectFit: "cover",
+              }}
+            />
+          </div>
+
+          <div>
+            <span
+              style={{
+                color: "#d4af37",
+                letterSpacing: "3px",
+                fontWeight: "700",
+              }}
+            >
+              FEATURED PROPERTY
+            </span>
+
+            <h2
+              style={{
+                fontSize: "46px",
+                marginTop: "20px",
+                marginBottom: "24px",
+                color: "#111827",
+              }}
+            >
+              Audi's Cabin
+            </h2>
+
+            <p
+              style={{
+                color: "#64748b",
+                lineHeight: "1.9",
+                fontSize: "20px",
+              }}
+            >
+              Experience a peaceful getaway surrounded by nature.
+              Audi's Cabin combines modern comfort, minimalist
+              architecture, and unforgettable hospitality to create
+              a premium stay experience.
+            </p>
+                        <div
+              style={{
+                display: "flex",
+                gap: "30px",
+                margin: "36px 0",
+                flexWrap: "wrap",
+              }}
+            >
+              <div>
+                <h3
+                  style={{
+                    color: "#d4af37",
+                    marginBottom: "8px",
+                  }}
+                >
+                  Nature
+                </h3>
+                <p style={{ color: "#64748b" }}>
+                  Peaceful surroundings
+                </p>
+              </div>
+
+              <div>
+                <h3
+                  style={{
+                    color: "#d4af37",
+                    marginBottom: "8px",
+                  }}
+                >
+                  Comfort
+                </h3>
+                <p style={{ color: "#64748b" }}>
+                  Modern cabin facilities
+                </p>
+              </div>
+
+              <div>
+                <h3
+                  style={{
+                    color: "#d4af37",
+                    marginBottom: "8px",
+                  }}
+                >
+                  Hospitality
+                </h3>
+                <p style={{ color: "#64748b" }}>
+                  Professional guest service
+                </p>
+              </div>
+            </div>
+
+            <div
+              style={{
+                display: "flex",
+                gap: "18px",
+                flexWrap: "wrap",
+              }}
+            >
+              <a
+                href="https://www.instagram.com/p/Da5Ci9gmXTn/?igsh=MWljZ3hiOGdrdjZlag=="
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  background: "#d4af37",
+                  color: "#111827",
+                  padding: "16px 32px",
+                  borderRadius: "10px",
+                  fontWeight: "700",
+                  textDecoration: "none",
+                }}
+              >
+                View on Instagram
+              </a>
+
+              <Link
+                to="/portfolio"
+                style={{
+                  border: "2px solid #d4af37",
+                  color: "#d4af37",
+                  padding: "16px 32px",
+                  borderRadius: "10px",
+                  fontWeight: "700",
+                  textDecoration: "none",
+                }}
+              >
+                View Portfolio
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
