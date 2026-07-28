@@ -5,88 +5,111 @@ export default function AboutPreview() {
     <section
       style={{
         padding: "100px 40px",
-        background: "#ffffff",
+        background: "#F8F6F1",
       }}
     >
       <div
         style={{
-          maxWidth: "1200px",
+          maxWidth: "1280px",
           margin: "0 auto",
           display: "grid",
-          gridTemplateColumns: "repeat(auto-fit,minmax(340px,1fr))",
+          gridTemplateColumns: "1fr 1fr",
           gap: "60px",
           alignItems: "center",
         }}
       >
         <div>
+          <img
+            src="/images/office.jpg"
+            alt="Audi's Clan Office"
+            style={{
+              width: "100%",
+              borderRadius: "18px",
+              objectFit: "cover",
+              boxShadow: "0 20px 40px rgba(0,0,0,.15)",
+            }}
+          />
+        </div>
+
+        <div>
           <span
             style={{
-              color: "#d4af37",
+              color: "#D4AF37",
               letterSpacing: "3px",
               fontWeight: "700",
+              textTransform: "uppercase",
             }}
           >
-            ABOUT AUDI'S CLAN
+            About Audi's Clan
           </span>
 
           <h2
             style={{
-              fontSize: "46px",
-              marginTop: "20px",
-              marginBottom: "24px",
+              fontSize: "48px",
               color: "#111827",
+              marginTop: "18px",
+              marginBottom: "24px",
+              lineHeight: "1.2",
             }}
           >
-            Building Sustainable Hospitality Investments
+            Investment-Driven Property Asset Management
           </h2>
 
           <p
             style={{
-              color: "#64748b",
+              color: "#555",
+              fontSize: "18px",
               lineHeight: "1.9",
-              fontSize: "20px",
-              marginBottom: "32px",
+              marginBottom: "20px",
             }}
           >
-            Audi's Clan specializes in property management,
-            hospitality operations, investment consulting,
-            and asset revitalization. We transform properties
-            into professionally managed, high-performing
-            investments.
+            Audi's Clan is a premier, investment-driven property asset
+            management firm specializing in high-yield turnaround
+            strategies for the hospitality and real estate sectors.
+          </p>
+
+          <p
+            style={{
+              color: "#555",
+              fontSize: "18px",
+              lineHeight: "1.9",
+              marginBottom: "20px",
+            }}
+          >
+            Operating with the precision and strategic foresight of a
+            specialized hedge fund, we deploy private capital and
+            operational expertise to maximize the financial,
+            commercial, and public value of diverse property
+            portfolios.
+          </p>
+
+          <p
+            style={{
+              color: "#555",
+              fontSize: "18px",
+              lineHeight: "1.9",
+              marginBottom: "35px",
+            }}
+          >
+            We bridge the gap between underutilized real estate and
+            institutional-grade profitability through strategic asset
+            optimization, monetization, and sustainable value creation.
           </p>
 
           <Link
             to="/about"
             style={{
               display: "inline-block",
-              background: "#d4af37",
+              background: "#D4AF37",
               color: "#111827",
-              padding: "16px 34px",
-              borderRadius: "10px",
               textDecoration: "none",
+              padding: "16px 32px",
+              borderRadius: "10px",
               fontWeight: "700",
             }}
           >
             Learn More
           </Link>
-        </div>
-
-        <div
-          style={{
-            borderRadius: "24px",
-            overflow: "hidden",
-            boxShadow: "0 20px 60px rgba(0,0,0,.15)",
-          }}
-        >
-          <img
-            src="https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1200&q=80"
-            alt="Audi's Clan"
-            style={{
-              width: "100%",
-              height: "500px",
-              objectFit: "cover",
-            }}
-          />
         </div>
       </div>
     </section>
