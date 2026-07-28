@@ -1,116 +1,101 @@
-export default function CompanyHighlights() {
-  const highlights = [
-    {
-      value: "10+",
-      title: "Managed Properties",
-      description:
-        "Hospitality and property assets managed with professional standards.",
-    },
-    {
-      value: "5",
-      title: "Core Services",
-      description:
-        "Manage, Sell, Rent, Revitalize, and Care for every investment asset.",
-    },
-    {
-      value: "100%",
-      title: "Client Commitment",
-      description:
-        "Every partnership is built on transparency, quality, and long-term growth.",
-    },
-    {
-      value: "24/7",
-      title: "Hospitality Support",
-      description:
-        "Operational support focused on guest satisfaction and asset performance.",
-    },
-  ];
+const highlights = [
+  {
+    title: "Investment Driven",
+    description:
+      "Every project is evaluated with institutional investment discipline to maximize long-term asset value.",
+  },
+  {
+    title: "Hospitality Excellence",
+    description:
+      "Professional operational standards that improve guest satisfaction, occupancy, and profitability.",
+  },
+  {
+    title: "Property Revitalization",
+    description:
+      "Transforming underutilized and distressed assets into productive commercial and hospitality destinations.",
+  },
+  {
+    title: "Asset Optimization",
+    description:
+      "Strategic management focused on increasing operational efficiency and sustainable financial returns.",
+  },
+];
 
+export default function CompanyHighlights() {
   return (
     <section
       style={{
-        background: "#0f172a",
-        color: "#ffffff",
-        padding: "100px 40px",
+        padding: "110px 40px",
+        background: "#F8F6F1",
       }}
     >
       <div
         style={{
-          maxWidth: "1200px",
+          maxWidth: "1280px",
           margin: "0 auto",
         }}
       >
-        <div
+        <span
           style={{
-            textAlign: "center",
+            color: "#D4AF37",
+            fontWeight: "700",
+            letterSpacing: "3px",
+            textTransform: "uppercase",
+          }}
+        >
+          Why Audi's Clan
+        </span>
+
+        <h2
+          style={{
+            fontSize: "50px",
+            color: "#111827",
+            marginTop: "20px",
+            marginBottom: "20px",
+          }}
+        >
+          Creating Sustainable Asset Value
+        </h2>
+
+        <p
+          style={{
+            maxWidth: "820px",
+            color: "#555",
+            fontSize: "20px",
+            lineHeight: "1.8",
             marginBottom: "60px",
           }}
         >
-          <span
-            style={{
-              color: "#d4af37",
-              letterSpacing: "3px",
-              fontWeight: "700",
-            }}
-          >
-            COMPANY HIGHLIGHTS
-          </span>
-
-          <h2
-            style={{
-              fontSize: "46px",
-              marginTop: "20px",
-              marginBottom: "24px",
-            }}
-          >
-            Trusted Hospitality & Property Partner
-          </h2>
-
-          <p
-            style={{
-              maxWidth: "760px",
-              margin: "0 auto",
-              color: "#cbd5e1",
-              lineHeight: "1.9",
-              fontSize: "20px",
-            }}
-          >
-            Audi's Clan is committed to building sustainable hospitality
-            businesses and increasing long-term investment value through
-            professional management and strategic partnerships.
-          </p>
-        </div>
+          Audi's Clan combines investment expertise, hospitality
+          operations, and strategic asset management into one integrated
+          platform. We create measurable value through disciplined
+          execution, operational excellence, and long-term property
+          optimization.
+        </p>
 
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit,minmax(250px,1fr))",
-            gap: "28px",
+            gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))",
+            gap: "30px",
           }}
         >
           {highlights.map((item) => (
             <div
               key={item.title}
               style={{
-                background: "#1e293b",
-                borderRadius: "20px",
-                padding: "36px",
-                border: "1px solid rgba(212,175,55,.2)",
+                background: "#ffffff",
+                padding: "35px",
+                borderRadius: "18px",
+                borderTop: "5px solid #D4AF37",
+                boxShadow: "0 15px 30px rgba(0,0,0,.08)",
               }}
             >
-              <h2
-                style={{
-                  color: "#d4af37",
-                  fontSize: "48px",
-                  marginBottom: "18px",
-                }}
-              >
-                {item.value}
-              </h2>
-
               <h3
                 style={{
-                  marginBottom: "16px",
+                  color: "#111827",
+                  fontSize: "28px",
+                  marginBottom: "18px",
                 }}
               >
                 {item.title}
@@ -118,8 +103,9 @@ export default function CompanyHighlights() {
 
               <p
                 style={{
-                  color: "#cbd5e1",
+                  color: "#666",
                   lineHeight: "1.8",
+                  fontSize: "17px",
                 }}
               >
                 {item.description}
