@@ -8,10 +8,10 @@ export default function HeroSection() {
         display: "flex",
         alignItems: "center",
         backgroundImage:
-          "linear-gradient(rgba(10,18,36,.75), rgba(10,18,36,.75)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1800&q=80')",
+          "linear-gradient(rgba(10,10,10,.65), rgba(10,10,10,.75)), url('/images/office.jpg')",
         backgroundSize: "cover",
         backgroundPosition: "center",
-        color: "#ffffff",
+        color: "#F5F5DC",
         padding: "80px 40px",
       }}
     >
@@ -24,41 +24,47 @@ export default function HeroSection() {
       >
         <span
           style={{
-            color: "#d4af37",
-            letterSpacing: "3px",
+            color: "#D4AF37",
+            letterSpacing: "4px",
             fontWeight: "700",
+            textTransform: "uppercase",
           }}
         >
-          THE AUDI'S CLAN JOGJA
+          Turning Sites into Solutions.
         </span>
 
         <h1
           style={{
+            fontFamily: "Georgia",
             fontSize: "72px",
             lineHeight: "1.1",
-            marginTop: "20px",
+            marginTop: "24px",
             marginBottom: "28px",
+            maxWidth: "900px",
           }}
         >
-          Property &
-          <span style={{ color: "#d4af37" }}>
+          Investment-Driven
+          <br />
+          Property Asset
+          <span style={{ color: "#D4AF37" }}>
             {" "}
-            Hospitality{" "}
+            Management
           </span>
-          Investment
         </h1>
 
         <p
           style={{
-            maxWidth: "720px",
-            color: "#d6dbe6",
+            maxWidth: "760px",
+            color: "#E5E7EB",
             lineHeight: "1.9",
             fontSize: "22px",
           }}
         >
-          We Manage, Sell, Rent, Revitalize and Care.
-          Transforming underutilized properties into premium
-          hospitality and investment assets.
+          Audi's Clan is a premier investment-driven property asset
+          management firm specializing in high-yield turnaround
+          strategies across hospitality and commercial real estate.
+          We transform underutilized properties into sustainable,
+          institutional-grade investment assets.
         </p>
 
         <div
@@ -72,8 +78,8 @@ export default function HeroSection() {
           <Link
             to="/portfolio"
             style={{
-              background: "#d4af37",
-              color: "#111827",
+              background: "#D4AF37",
+              color: "#0A0A0A",
               textDecoration: "none",
               padding: "16px 34px",
               borderRadius: "10px",
@@ -86,8 +92,8 @@ export default function HeroSection() {
           <Link
             to="/contact"
             style={{
-              border: "2px solid #d4af37",
-              color: "#d4af37",
+              border: "2px solid #D4AF37",
+              color: "#D4AF37",
               textDecoration: "none",
               padding: "16px 34px",
               borderRadius: "10px",
@@ -96,6 +102,85 @@ export default function HeroSection() {
           >
             Contact Us
           </Link>
+        </div>
+
+        <div
+          style={{
+            display: "flex",
+            gap: "60px",
+            marginTop: "80px",
+            flexWrap: "wrap",
+          }}
+        >
+          <div>
+            <h2
+              style={{
+                color: "#D4AF37",
+                fontSize: "42px",
+                margin: 0,
+              }}
+            >
+              MANAGE
+            </h2>
+
+            <p>Institutional-grade Management</p>
+          </div>
+
+          <div>
+            <h2
+              style={{
+                color: "#D4AF37",
+                fontSize: "42px",
+                margin: 0,
+              }}
+            >
+              SELL
+            </h2>
+
+            <p>Data-driven Asset Strategy</p>
+          </div>
+
+          <div>
+            <h2
+              style={{
+                color: "#D4AF37",
+                fontSize: "42px",
+                margin: 0,
+              }}
+            >
+              RENT
+            </h2>
+
+            <p>Yield Optimization</p>
+          </div>
+
+          <div>
+            <h2
+              style={{
+                color: "#D4AF37",
+                fontSize: "42px",
+                margin: 0,
+              }}
+            >
+              REVITALIZE
+            </h2>
+
+            <p>Transform Underutilized Assets</p>
+          </div>
+
+          <div>
+            <h2
+              style={{
+                color: "#D4AF37",
+                fontSize: "42px",
+                margin: 0,
+              }}
+            >
+              CARE
+            </h2>
+
+            <p>Long-Term Preservation</p>
+          </div>
         </div>
       </div>
     </section>
