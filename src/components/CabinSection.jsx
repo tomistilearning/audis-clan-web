@@ -1,113 +1,147 @@
 import { Link } from "react-router-dom";
 
+const cabins = [
+  {
+    title: "Premium Cabin Experience",
+    image: "/images/cabin1.jpg",
+  },
+  {
+    title: "Nature Escape Cabin",
+    image: "/images/cabin2.jpg",
+  },
+  {
+    title: "Luxury Forest Cabin",
+    image: "/images/cabin3.jpg",
+  },
+];
+
 export default function CabinSection() {
   return (
     <section
       style={{
+        padding: "110px 40px",
         background: "#ffffff",
-        padding: "100px 40px",
       }}
     >
       <div
         style={{
-          maxWidth: "1200px",
+          maxWidth: "1280px",
           margin: "0 auto",
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit,minmax(340px,1fr))",
-          gap: "60px",
-          alignItems: "center",
         }}
       >
-        <div
+        <span
           style={{
-            borderRadius: "24px",
-            overflow: "hidden",
-            boxShadow: "0 20px 60px rgba(0,0,0,.15)",
+            color: "#D4AF37",
+            fontWeight: "700",
+            letterSpacing: "3px",
+            textTransform: "uppercase",
           }}
         >
-          <img
-            src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1200&q=80"
-            alt="Audi's Cabin"
-            style={{
-              width: "100%",
-              height: "500px",
-              objectFit: "cover",
-            }}
-          />
+          Cabin Collection
+        </span>
+
+        <h2
+          style={{
+            fontSize: "48px",
+            color: "#111827",
+            marginTop: "18px",
+            marginBottom: "20px",
+          }}
+        >
+          Premium Cabin Destinations
+        </h2>
+
+        <p
+          style={{
+            maxWidth: "760px",
+            color: "#555",
+            lineHeight: "1.8",
+            fontSize: "19px",
+            marginBottom: "60px",
+          }}
+        >
+          Audi's Clan develops and manages premium cabin properties
+          designed to deliver exceptional guest experiences while
+          generating sustainable long-term investment value.
+        </p>
+
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit,minmax(340px,1fr))",
+            gap: "30px",
+          }}
+        >
+          {cabins.map((item) => (
+            <div
+              key={item.title}
+              style={{
+                background: "#fff",
+                borderRadius: "18px",
+                overflow: "hidden",
+                boxShadow: "0 12px 30px rgba(0,0,0,.08)",
+              }}
+            >
+              <img
+                src={item.image}
+                alt={item.title}
+                style={{
+                  width: "100%",
+                  height: "260px",
+                  objectFit: "cover",
+                }}
+              />
+
+              <div
+                style={{
+                  padding: "24px",
+                }}
+              >
+                <h3
+                  style={{
+                    fontSize: "28px",
+                    color: "#111827",
+                    marginBottom: "12px",
+                  }}
+                >
+                  {item.title}
+                </h3>
+
+                <p
+                  style={{
+                    color: "#666",
+                    lineHeight: "1.8",
+                  }}
+                >
+                  Modern architecture, strategic location, premium
+                  facilities, and professional management for
+                  hospitality excellence.
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
 
-        <div>
-          <span
+        <div
+          style={{
+            marginTop: "55px",
+            textAlign: "center",
+          }}
+        >
+          <Link
+            to="/cabin"
             style={{
-              color: "#d4af37",
-              letterSpacing: "3px",
+              display: "inline-block",
+              padding: "16px 36px",
+              background: "#D4AF37",
+              color: "#111827",
+              textDecoration: "none",
+              borderRadius: "10px",
               fontWeight: "700",
             }}
           >
-            FEATURED PROPERTY
-          </span>
-
-          <h2
-            style={{
-              fontSize: "46px",
-              marginTop: "20px",
-              marginBottom: "24px",
-              color: "#111827",
-            }}
-          >
-            Audi's Cabin
-          </h2>
-
-          <p
-            style={{
-              color: "#64748b",
-              lineHeight: "1.9",
-              fontSize: "20px",
-              marginBottom: "32px",
-            }}
-          >
-            A premium nature-inspired cabin managed by Audi's Clan,
-            designed to provide comfort, tranquility, and memorable
-            hospitality experiences for every guest.
-          </p>
-
-          <div
-            style={{
-              display: "flex",
-              gap: "18px",
-              flexWrap: "wrap",
-            }}
-          >
-            <a
-              href="https://www.instagram.com/p/Da5Ci9gmXTn/?igsh=MWljZ3hiOGdrdjZlag=="
-              target="_blank"
-              rel="noopener noreferrer"
-              style={{
-                background: "#d4af37",
-                color: "#111827",
-                textDecoration: "none",
-                padding: "16px 32px",
-                borderRadius: "10px",
-                fontWeight: "700",
-              }}
-            >
-              View on Instagram
-            </a>
-
-            <Link
-              to="/portfolio"
-              style={{
-                border: "2px solid #d4af37",
-                color: "#d4af37",
-                textDecoration: "none",
-                padding: "16px 32px",
-                borderRadius: "10px",
-                fontWeight: "700",
-              }}
-            >
-              View Portfolio
-            </Link>
-          </div>
+            Explore Cabin
+          </Link>
         </div>
       </div>
     </section>
