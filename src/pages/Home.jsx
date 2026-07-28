@@ -651,6 +651,170 @@ export default function Home() {
           </div>
         </div>
       </section>
+            <section
+        style={{
+          background: "#f8fafc",
+          padding: "100px 40px",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "1200px",
+            margin: "0 auto",
+            display: "grid",
+            gridTemplateColumns:
+              "repeat(auto-fit,minmax(340px,1fr))",
+            gap: "60px",
+            alignItems: "center",
+          }}
+        >
+          <div>
+            <span
+              style={{
+                color: "#d4af37",
+                letterSpacing: "3px",
+                fontWeight: "700",
+              }}
+            >
+              FEATURED PROPERTY
+            </span>
+
+            <h2
+              style={{
+                fontSize: "46px",
+                marginTop: "20px",
+                marginBottom: "24px",
+                color: "#111827",
+              }}
+            >
+              Audi's Homestay
+            </h2>
+
+            <p
+              style={{
+                color: "#64748b",
+                lineHeight: "1.9",
+                fontSize: "20px",
+              }}
+            >
+              Audi's Homestay offers a warm and comfortable stay for
+              families, business travelers, and holiday guests with
+              professional hospitality management and a welcoming
+              atmosphere.
+            </p>
+
+            <div
+              style={{
+                display: "flex",
+                gap: "30px",
+                margin: "36px 0",
+                flexWrap: "wrap",
+              }}
+            >
+                            <div>
+                <h3
+                  style={{
+                    color: "#d4af37",
+                    marginBottom: "8px",
+                  }}
+                >
+                  Family Friendly
+                </h3>
+
+                <p style={{ color: "#64748b" }}>
+                  Comfortable for families and groups.
+                </p>
+              </div>
+
+              <div>
+                <h3
+                  style={{
+                    color: "#d4af37",
+                    marginBottom: "8px",
+                  }}
+                >
+                  Strategic Location
+                </h3>
+
+                <p style={{ color: "#64748b" }}>
+                  Easy access to tourism and business destinations.
+                </p>
+              </div>
+
+              <div>
+                <h3
+                  style={{
+                    color: "#d4af37",
+                    marginBottom: "8px",
+                  }}
+                >
+                  Professional Service
+                </h3>
+
+                <p style={{ color: "#64748b" }}>
+                  Managed with Audi's Clan hospitality standards.
+                </p>
+              </div>
+            </div>
+
+            <div
+              style={{
+                display: "flex",
+                gap: "18px",
+                flexWrap: "wrap",
+              }}
+            >
+              <a
+                href="https://www.instagram.com/p/Da41jLsDx7b/?igsh=MTZxaXd5c3BvNThiMQ=="
+                target="_blank"
+                rel="noopener noreferrer"
+                style={{
+                  background: "#d4af37",
+                  color: "#111827",
+                  padding: "16px 32px",
+                  borderRadius: "10px",
+                  textDecoration: "none",
+                  fontWeight: "700",
+                }}
+              >
+                View on Instagram
+              </a>
+
+              <Link
+                to="/portfolio"
+                style={{
+                  border: "2px solid #d4af37",
+                  color: "#d4af37",
+                  padding: "16px 32px",
+                  borderRadius: "10px",
+                  textDecoration: "none",
+                  fontWeight: "700",
+                }}
+              >
+                View Portfolio
+              </Link>
+            </div>
+          </div>
+
+          <div
+            style={{
+              borderRadius: "24px",
+              overflow: "hidden",
+              boxShadow: "0 20px 60px rgba(0,0,0,.15)",
+            }}
+          >
+            <img
+              src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80"
+              alt="Audi's Homestay"
+              style={{
+                width: "100%",
+                height: "480px",
+                objectFit: "cover",
+              }}
+            />
+          </div>
+        </div>
+      </section>
     </>
   );
 }
