@@ -956,6 +956,114 @@ export default function Home() {
           </a>
         </div>
       </section>
+            <section
+        style={{
+          background: "#0f172a",
+          padding: "100px 40px",
+          color: "#ffffff",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "1200px",
+            margin: "0 auto",
+            textAlign: "center",
+          }}
+        >
+          <span
+            style={{
+              color: "#d4af37",
+              letterSpacing: "3px",
+              fontWeight: "700",
+            }}
+          >
+            COMPANY HIGHLIGHTS
+          </span>
+
+          <h2
+            style={{
+              fontSize: "46px",
+              marginTop: "20px",
+              marginBottom: "24px",
+            }}
+          >
+            Trusted Property &
+            Hospitality Management
+          </h2>
+
+          <p
+            style={{
+              maxWidth: "760px",
+              margin: "0 auto 60px",
+              color: "#cbd5e1",
+              lineHeight: "1.9",
+              fontSize: "20px",
+            }}
+          >
+            Audi's Clan is committed to creating sustainable value
+            through professional hospitality operations, strategic
+            investment, and long-term partnerships.
+          </p>
+
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns:
+                "repeat(auto-fit,minmax(240px,1fr))",
+              gap: "28px",
+            }}
+          >
+                        {[
+              {
+                value: "10+",
+                title: "Managed Properties",
+              },
+              {
+                value: "5",
+                title: "Core Services",
+              },
+              {
+                value: "100%",
+                title: "Client Commitment",
+              },
+              {
+                value: "24/7",
+                title: "Hospitality Support",
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                style={{
+                  background: "#1e293b",
+                  borderRadius: "20px",
+                  padding: "40px 24px",
+                  border: "1px solid rgba(212,175,55,.2)",
+                }}
+              >
+                <h2
+                  style={{
+                    color: "#d4af37",
+                    fontSize: "48px",
+                    marginBottom: "16px",
+                  }}
+                >
+                  {item.value}
+                </h2>
+
+                <p
+                  style={{
+                    color: "#e2e8f0",
+                    fontSize: "18px",
+                    fontWeight: "600",
+                  }}
+                >
+                  {item.title}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     </>
   );
 }
