@@ -1,14 +1,18 @@
 import { Link } from "react-router-dom";
-
+import officeHero from "../assets/images/office-1.jpg";
 export default function HeroSection() {
   return (
     <section
       style={{
         minHeight: "100vh",
         display: "flex",
-        alignItems: "center",
-        backgroundImage:
-          "linear-gradient(rgba(10,10,10,.65), rgba(10,10,10,.75)), url('/images/office.jpg')",
+        alignItems: "center",backgroundImage: `
+linear-gradient(
+rgba(10,10,10,.65),
+rgba(10,10,10,.75)
+),
+url(${officeHero})
+`,
         backgroundSize: "cover",
         backgroundPosition: "center",
         color: "#F5F5DC",
