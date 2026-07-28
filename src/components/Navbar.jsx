@@ -1,28 +1,28 @@
 import { Link, NavLink } from "react-router-dom";
 
 export default function Navbar() {
-  const navStyle = ({ isActive }) => ({
-    color: isActive ? "#d4af37" : "#ffffff",
+  const navLinkStyle = ({ isActive }) => ({
+    color: isActive ? "#D4AF37" : "#F5F5DC",
     textDecoration: "none",
-    fontWeight: "600",
-    transition: "0.3s",
+    fontWeight: 600,
+    fontSize: "16px",
   });
 
   return (
     <header
       style={{
+        background: "#0A0A0A",
         position: "sticky",
         top: 0,
         zIndex: 1000,
-        background: "#0f172a",
-        borderBottom: "1px solid rgba(255,255,255,.08)",
+        borderBottom: "1px solid rgba(212,175,55,.15)",
       }}
     >
       <div
         style={{
-          maxWidth: "1200px",
+          maxWidth: "1280px",
           margin: "0 auto",
-          padding: "18px 24px",
+          padding: "18px 40px",
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
@@ -39,9 +39,9 @@ export default function Navbar() {
           <div>
             <h2
               style={{
-                color: "#d4af37",
                 margin: 0,
-                fontSize: "28px",
+                color: "#D4AF37",
+                fontFamily: "Georgia",
               }}
             >
               Audi's Clan
@@ -49,11 +49,11 @@ export default function Navbar() {
 
             <small
               style={{
-                color: "#cbd5e1",
+                color: "#F5F5DC",
                 letterSpacing: "2px",
               }}
             >
-              PROPERTY • HOSPITALITY
+              Turning Sites into Solutions.
             </small>
           </div>
         </Link>
@@ -61,27 +61,27 @@ export default function Navbar() {
         <nav
           style={{
             display: "flex",
-            gap: "24px",
+            gap: "28px",
             flexWrap: "wrap",
           }}
         >
-          <NavLink to="/" style={navStyle}>
+          <NavLink to="/" style={navLinkStyle}>
             Home
           </NavLink>
 
-          <NavLink to="/about" style={navStyle}>
+          <NavLink to="/about" style={navLinkStyle}>
             About
           </NavLink>
 
-          <NavLink to="/services" style={navStyle}>
+          <NavLink to="/services" style={navLinkStyle}>
             Services
           </NavLink>
 
-          <NavLink to="/portfolio" style={navStyle}>
+          <NavLink to="/portfolio" style={navLinkStyle}>
             Portfolio
           </NavLink>
 
-          <NavLink to="/contact" style={navStyle}>
+          <NavLink to="/contact" style={navLinkStyle}>
             Contact
           </NavLink>
         </nav>
