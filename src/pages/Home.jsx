@@ -5,6 +5,7 @@ import CabinSection from "../components/CabinSection";
 import HomestaySection from "../components/HomestaySection";
 import GallerySection from "../components/GallerySection";
 import CompanyHighlights from "../components/CompanyHighlights";
+import TeamSection from "../components/TeamSection";
 
 export default function Home() {
   return (
@@ -22,6 +23,8 @@ export default function Home() {
       <GallerySection />
 
       <CompanyHighlights />
+
+      <TeamSection />
     </>
   );
 }
