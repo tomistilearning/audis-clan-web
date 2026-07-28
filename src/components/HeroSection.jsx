@@ -7,7 +7,8 @@ export default function HeroSection() {
       style={{
         minHeight: "100vh",
         display: "flex",
-        alignItems: "center",backgroundImage: `
+        alignItems: "center",
+        backgroundImage: `
 linear-gradient(
 rgba(10,10,10,.55),
 rgba(10,10,10,.78)
@@ -28,7 +29,7 @@ url(${officeHero})
           width: "100%",
           display: "flex",
           flexDirection: "column",
-          alignItems: "flex-start",,
+          alignItems: "flex-start",
         }}
       >
         <img
