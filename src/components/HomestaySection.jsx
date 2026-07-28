@@ -1,114 +1,148 @@
 import { Link } from "react-router-dom";
 
+const homestays = [
+  {
+    title: "Executive Homestay",
+    image: "/images/homestay1.jpg",
+  },
+  {
+    title: "Family Homestay",
+    image: "/images/homestay2.jpg",
+  },
+  {
+    title: "Premium Residence",
+    image: "/images/homestay3.jpg",
+  },
+];
+
 export default function HomestaySection() {
   return (
     <section
       style={{
-        background: "#f8fafc",
-        padding: "100px 40px",
+        padding: "110px 40px",
+        background: "#F8F6F1",
       }}
     >
       <div
         style={{
-          maxWidth: "1200px",
+          maxWidth: "1280px",
           margin: "0 auto",
-          display: "grid",
-          gridTemplateColumns: "repeat(auto-fit,minmax(340px,1fr))",
-          gap: "60px",
-          alignItems: "center",
         }}
       >
-        <div>
-          <span
-            style={{
-              color: "#d4af37",
-              letterSpacing: "3px",
-              fontWeight: "700",
-            }}
-          >
-            FEATURED PROPERTY
-          </span>
+        <span
+          style={{
+            color: "#D4AF37",
+            fontWeight: "700",
+            letterSpacing: "3px",
+            textTransform: "uppercase",
+          }}
+        >
+          Homestay Collection
+        </span>
 
-          <h2
-            style={{
-              fontSize: "46px",
-              marginTop: "20px",
-              marginBottom: "24px",
-              color: "#111827",
-            }}
-          >
-            Audi's Homestay
-          </h2>
+        <h2
+          style={{
+            fontSize: "48px",
+            color: "#111827",
+            marginTop: "18px",
+            marginBottom: "20px",
+          }}
+        >
+          Comfortable Living,
+          Premium Hospitality
+        </h2>
 
-          <p
-            style={{
-              color: "#64748b",
-              lineHeight: "1.9",
-              fontSize: "20px",
-              marginBottom: "32px",
-            }}
-          >
-            Audi's Homestay provides a warm and comfortable accommodation
-            experience for families, business travelers, and holiday guests.
-            Professionally managed by Audi's Clan with a strong focus on
-            hospitality quality and guest satisfaction.
-          </p>
+        <p
+          style={{
+            maxWidth: "760px",
+            color: "#555",
+            lineHeight: "1.8",
+            fontSize: "19px",
+            marginBottom: "60px",
+          }}
+        >
+          Our homestay portfolio is professionally managed to provide
+          exceptional guest experiences while delivering sustainable
+          occupancy and long-term investment performance.
+        </p>
 
-          <div
-            style={{
-              display: "flex",
-              gap: "18px",
-              flexWrap: "wrap",
-            }}
-          >
-            <a
-              href="https://www.instagram.com/p/Da41jLsDx7b/?igsh=MTZxaXd5c3BvNThiMQ=="
-              target="_blank"
-              rel="noopener noreferrer"
+        <div
+          style={{
+            display: "grid",
+            gridTemplateColumns: "repeat(auto-fit,minmax(340px,1fr))",
+            gap: "30px",
+          }}
+        >
+          {homestays.map((item) => (
+            <div
+              key={item.title}
               style={{
-                background: "#d4af37",
-                color: "#111827",
-                textDecoration: "none",
-                padding: "16px 32px",
-                borderRadius: "10px",
-                fontWeight: "700",
+                background: "#fff",
+                borderRadius: "18px",
+                overflow: "hidden",
+                boxShadow: "0 12px 30px rgba(0,0,0,.08)",
               }}
             >
-              View on Instagram
-            </a>
+              <img
+                src={item.image}
+                alt={item.title}
+                style={{
+                  width: "100%",
+                  height: "260px",
+                  objectFit: "cover",
+                }}
+              />
 
-            <Link
-              to="/portfolio"
-              style={{
-                border: "2px solid #d4af37",
-                color: "#d4af37",
-                textDecoration: "none",
-                padding: "16px 32px",
-                borderRadius: "10px",
-                fontWeight: "700",
-              }}
-            >
-              View Portfolio
-            </Link>
-          </div>
+              <div
+                style={{
+                  padding: "24px",
+                }}
+              >
+                <h3
+                  style={{
+                    fontSize: "28px",
+                    color: "#111827",
+                    marginBottom: "12px",
+                  }}
+                >
+                  {item.title}
+                </h3>
+
+                <p
+                  style={{
+                    color: "#666",
+                    lineHeight: "1.8",
+                  }}
+                >
+                  Professionally operated accommodation with modern
+                  facilities, strategic locations, and premium service
+                  standards to maximize guest satisfaction.
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
 
         <div
           style={{
-            borderRadius: "24px",
-            overflow: "hidden",
-            boxShadow: "0 20px 60px rgba(0,0,0,.15)",
+            marginTop: "55px",
+            textAlign: "center",
           }}
         >
-          <img
-            src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1200&q=80"
-            alt="Audi's Homestay"
+          <Link
+            to="/homestay"
             style={{
-              width: "100%",
-              height: "500px",
-              objectFit: "cover",
+              display: "inline-block",
+              padding: "16px 36px",
+              background: "#111827",
+              color: "#fff",
+              textDecoration: "none",
+              borderRadius: "10px",
+              fontWeight: "700",
             }}
-          />
+          >
+            Explore Homestays
+          </Link>
         </div>
       </div>
     </section>
