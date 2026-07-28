@@ -54,7 +54,7 @@ url(${officeHero})
         <h1
           style={{
             fontFamily: "Georgia",
-            fontSize: "clamp(48px,8vw,82px)",,
+            fontSize: "clamp(48px,8vw,82px)",
             lineHeight: "1.1",
             marginTop: "24px",
             marginBottom: "36px",
