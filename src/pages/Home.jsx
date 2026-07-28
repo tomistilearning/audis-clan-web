@@ -237,6 +237,126 @@ export default function Home() {
           </div>
         </div>
       </section>
+            <section
+        style={{
+          background: "#f8fafc",
+          padding: "100px 40px",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "1200px",
+            margin: "0 auto",
+          }}
+        >
+          <div
+            style={{
+              textAlign: "center",
+              marginBottom: "60px",
+            }}
+          >
+            <span
+              style={{
+                color: "#d4af37",
+                letterSpacing: "3px",
+                fontWeight: "700",
+              }}
+            >
+              THE AUDI'S CLAN JOGJA
+            </span>
+
+            <h2
+              style={{
+                fontSize: "46px",
+                marginTop: "20px",
+                color: "#111827",
+              }}
+            >
+              Building Better Hospitality Investments
+            </h2>
+
+            <p
+              style={{
+                maxWidth: "760px",
+                margin: "24px auto 0",
+                color: "#64748b",
+                lineHeight: "1.9",
+                fontSize: "20px",
+              }}
+            >
+              We help property owners transform villas, cabins,
+              homestays and hospitality assets into profitable,
+              professionally managed investments.
+            </p>
+          </div>
+
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns:
+                "repeat(auto-fit,minmax(220px,1fr))",
+              gap: "24px",
+            }}
+          >
+                        {[
+              "Manage",
+              "Sell",
+              "Rent",
+              "Revitalize",
+              "Care",
+            ].map((item) => (
+              <div
+                key={item}
+                style={{
+                  background: "#ffffff",
+                  borderRadius: "18px",
+                  padding: "32px",
+                  textAlign: "center",
+                  boxShadow: "0 10px 30px rgba(0,0,0,.08)",
+                }}
+              >
+                <div
+                  style={{
+                    width: "70px",
+                    height: "70px",
+                    borderRadius: "50%",
+                    background: "#d4af37",
+                    color: "#111827",
+                    margin: "0 auto 24px",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    fontSize: "28px",
+                    fontWeight: "700",
+                  }}
+                >
+                  {item.charAt(0)}
+                </div>
+
+                <h3
+                  style={{
+                    marginBottom: "16px",
+                    color: "#111827",
+                  }}
+                >
+                  {item}
+                </h3>
+
+                <p
+                  style={{
+                    color: "#64748b",
+                    lineHeight: "1.8",
+                  }}
+                >
+                  Audi's Clan delivers professional {item.toLowerCase()} services
+                  with a focus on hospitality excellence, sustainable growth,
+                  and long-term property value.
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     </>
   );
 }
