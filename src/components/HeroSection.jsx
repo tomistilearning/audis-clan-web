@@ -183,7 +183,7 @@ transition: ".3s",
             <h2
               style={{
                 color: "#D4AF37",
-                fontSize: 36px",
+                fontSize: "36px",
                 margin: 0,
               }}
             >
