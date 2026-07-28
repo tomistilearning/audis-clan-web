@@ -1,14 +1,13 @@
-import { Link } from "react-router-dom";
-
-const links = [
-  { to: "/", label: "Home" },
-  { to: "/about", label: "About" },
-  { to: "/services", label: "Services" },
-  { to: "/portfolio", label: "Portfolio" },
-  { to: "/contact", label: "Contact" },
-];
+import { Link, NavLink } from "react-router-dom";
 
 export default function Navbar() {
+  const navStyle = ({ isActive }) => ({
+    color: isActive ? "#d4af37" : "#ffffff",
+    textDecoration: "none",
+    fontWeight: "600",
+    transition: "0.3s",
+  });
+
   return (
     <header
       style={{
@@ -16,7 +15,7 @@ export default function Navbar() {
         top: 0,
         zIndex: 1000,
         background: "#0f172a",
-        borderBottom: "1px solid rgba(255,255,255,0.08)",
+        borderBottom: "1px solid rgba(255,255,255,.08)",
       }}
     >
       <div
@@ -35,25 +34,27 @@ export default function Navbar() {
           to="/"
           style={{
             textDecoration: "none",
-            color: "#fff",
           }}
         >
-          <div
-            style={{
-              fontSize: "28px",
-              fontWeight: "700",
-            }}
-          >
-            Audi's Clan
-          </div>
+          <div>
+            <h2
+              style={{
+                color: "#d4af37",
+                margin: 0,
+                fontSize: "28px",
+              }}
+            >
+              Audi's Clan
+            </h2>
 
-          <div
-            style={{
-              fontSize: "13px",
-              color: "#cbd5e1",
-            }}
-          >
-            Hospitality • Property • Investment
+            <small
+              style={{
+                color: "#cbd5e1",
+                letterSpacing: "2px",
+              }}
+            >
+              PROPERTY • HOSPITALITY
+            </small>
           </div>
         </Link>
 
@@ -64,19 +65,25 @@ export default function Navbar() {
             flexWrap: "wrap",
           }}
         >
-          {links.map((link) => (
-            <Link
-              key={link.to}
-              to={link.to}
-              style={{
-                color: "#fff",
-                textDecoration: "none",
-                fontWeight: "600",
-              }}
-            >
-              {link.label}
-            </Link>
-          ))}
+          <NavLink to="/" style={navStyle}>
+            Home
+          </NavLink>
+
+          <NavLink to="/about" style={navStyle}>
+            About
+          </NavLink>
+
+          <NavLink to="/services" style={navStyle}>
+            Services
+          </NavLink>
+
+          <NavLink to="/portfolio" style={navStyle}>
+            Portfolio
+          </NavLink>
+
+          <NavLink to="/contact" style={navStyle}>
+            Contact
+          </NavLink>
         </nav>
       </div>
     </header>
