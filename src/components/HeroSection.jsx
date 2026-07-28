@@ -1,5 +1,6 @@
 import { Link } from "react-router-dom";
 import officeHero from "../assets/images/office-1.jpg";
+import logo from "../assets/images/logo-gold.png";
 export default function HeroSection() {
   return (
     <section
@@ -8,15 +9,16 @@ export default function HeroSection() {
         display: "flex",
         alignItems: "center",backgroundImage: `
 linear-gradient(
-rgba(10,10,10,.65),
-rgba(10,10,10,.75)
+rgba(10,10,10,.55),
+rgba(10,10,10,.78)
 ),
-url(${officeHero})
+url(${office})
 `,
         backgroundSize: "cover",
         backgroundPosition: "center",
+        backgroundRepeat: "no-repeat",
         color: "#F5F5DC",
-        padding: "80px 40px",
+        padding: "120px 40px",
       }}
     >
       <div
@@ -24,8 +26,18 @@ url(${officeHero})
           maxWidth: "1280px",
           margin: "0 auto",
           width: "100%",
+          display: "flex",
+          alignItems: "center",
         }}
       >
+        <img
+  src={logo}
+  alt="Audi's Clan"
+  style={{
+    width: "110px",
+    marginBottom: "32px",
+  }}
+/>
         <span
           style={{
             color: "#D4AF37",
@@ -40,11 +52,11 @@ url(${officeHero})
         <h1
           style={{
             fontFamily: "Georgia",
-            fontSize: "72px",
+            fontSize: "82px",
             lineHeight: "1.1",
             marginTop: "24px",
-            marginBottom: "28px",
-            maxWidth: "900px",
+            marginBottom: "36px",
+            maxWidth: "820px",
           }}
         >
           Investment-Driven
