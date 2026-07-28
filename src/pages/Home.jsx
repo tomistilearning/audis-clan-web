@@ -357,6 +357,140 @@ export default function Home() {
           </div>
         </div>
       </section>
+            <section
+        style={{
+          background: "#0f172a",
+          color: "#ffffff",
+          padding: "100px 40px",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "1200px",
+            margin: "0 auto",
+          }}
+        >
+          <div
+            style={{
+              textAlign: "center",
+              marginBottom: "60px",
+            }}
+          >
+            <span
+              style={{
+                color: "#d4af37",
+                letterSpacing: "3px",
+                fontWeight: "700",
+              }}
+            >
+              WHY CHOOSE US
+            </span>
+
+            <h2
+              style={{
+                fontSize: "46px",
+                marginTop: "20px",
+              }}
+            >
+              Your Trusted Hospitality &
+              Property Partner
+            </h2>
+
+            <p
+              style={{
+                maxWidth: "760px",
+                margin: "24px auto 0",
+                color: "#cbd5e1",
+                lineHeight: "1.9",
+                fontSize: "20px",
+              }}
+            >
+              We combine hospitality experience,
+              operational excellence, strategic investment,
+              and long-term asset management into one
+              integrated solution.
+            </p>
+          </div>
+
+          <div
+            style={{
+              display: "grid",
+              gridTemplateColumns:
+                "repeat(auto-fit,minmax(260px,1fr))",
+              gap: "28px",
+            }}
+          >
+                        {[
+              {
+                title: "Professional Management",
+                description:
+                  "Experienced hospitality and property management focused on operational excellence.",
+              },
+              {
+                title: "Investment Focus",
+                description:
+                  "Every decision is designed to increase long-term asset value and sustainable returns.",
+              },
+              {
+                title: "Hospitality Excellence",
+                description:
+                  "Delivering memorable guest experiences through consistent quality and service.",
+              },
+              {
+                title: "Long-Term Partnership",
+                description:
+                  "We work closely with property owners to build sustainable business growth together.",
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                style={{
+                  background: "#1e293b",
+                  borderRadius: "18px",
+                  padding: "32px",
+                  border: "1px solid rgba(212,175,55,.25)",
+                }}
+              >
+                <div
+                  style={{
+                    width: "64px",
+                    height: "64px",
+                    borderRadius: "50%",
+                    background: "#d4af37",
+                    color: "#111827",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
+                    fontWeight: "700",
+                    fontSize: "24px",
+                    marginBottom: "24px",
+                  }}
+                >
+                  ✓
+                </div>
+
+                <h3
+                  style={{
+                    marginBottom: "16px",
+                    color: "#ffffff",
+                  }}
+                >
+                  {item.title}
+                </h3>
+
+                <p
+                  style={{
+                    color: "#cbd5e1",
+                    lineHeight: "1.8",
+                  }}
+                >
+                  {item.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
     </>
   );
 }
