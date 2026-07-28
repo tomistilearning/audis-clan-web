@@ -1,250 +1,190 @@
 export default function Contact() {
   return (
-    <>
-      <section
+    <section
+      style={{
+        padding: "100px 40px",
+        background: "#F8F6F1",
+        minHeight: "100vh",
+      }}
+    >
+      <div
         style={{
-          minHeight: "70vh",
-          display: "flex",
-          alignItems: "center",
-          backgroundImage:
-            "linear-gradient(rgba(15,23,42,.82), rgba(15,23,42,.82)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80')",
-          backgroundSize: "cover",
-          backgroundPosition: "center",
-          color: "#ffffff",
-          padding: "100px 40px",
+          maxWidth: "1200px",
+          margin: "0 auto",
         }}
       >
-        <div
+        <span
           style={{
-            maxWidth: "1200px",
-            margin: "0 auto",
-            width: "100%",
+            color: "#D4AF37",
+            fontWeight: "700",
+            letterSpacing: "3px",
+            textTransform: "uppercase",
           }}
         >
-          <span
-            style={{
-              color: "#d4af37",
-              letterSpacing: "3px",
-              fontWeight: "700",
-            }}
-          >
-            CONTACT AUDI'S CLAN
-          </span>
+          Contact Audi's Clan
+        </span>
 
-          <h1
-            style={{
-              fontSize: "64px",
-              marginTop: "20px",
-              marginBottom: "30px",
-              lineHeight: "1.1",
-              maxWidth: "760px",
-            }}
-          >
-            Let's Discuss Your Property
-          </h1>
+        <h1
+          style={{
+            fontSize: "54px",
+            color: "#111827",
+            marginTop: "20px",
+            marginBottom: "20px",
+          }}
+        >
+          Let's Build Value Together
+        </h1>
 
-          <p
-            style={{
-              maxWidth: "720px",
-              fontSize: "21px",
-              lineHeight: "1.9",
-              color: "#d6dbe6",
-            }}
-          >
-            Whether you need hospitality management, investment advice,
-            or property revitalization, our team is ready to help.
-          </p>
-        </div>
-      </section>
+        <p
+          style={{
+            maxWidth: "760px",
+            color: "#555",
+            lineHeight: "1.9",
+            fontSize: "20px",
+            marginBottom: "60px",
+          }}
+        >
+          Whether you are a property owner, investor, or hospitality
+          partner, our team is ready to discuss opportunities and help
+          maximize the value of your property assets.
+        </p>
 
-      <section
-        style={{
-          padding: "100px 40px",
-          background: "#ffffff",
-        }}
-      >
         <div
           style={{
-            maxWidth: "1200px",
-            margin: "0 auto",
             display: "grid",
-            gridTemplateColumns:
-              "repeat(auto-fit,minmax(340px,1fr))",
-            gap: "50px",
+            gridTemplateColumns: "repeat(auto-fit,minmax(340px,1fr))",
+            gap: "30px",
           }}
         >
-          <div>
-            <h2
-              style={{
-                fontSize: "42px",
-                marginBottom: "30px",
-              }}
-            >
-              Contact Information
-            </h2>
-
-            <div style={{ marginBottom: "24px" }}>
-              <h3>Email</h3>
-              <p style={{ color: "#555" }}>
-                info@audisclan.com
-              </p>
-            </div>
-
-            <div style={{ marginBottom: "24px" }}>
-              <h3>Instagram</h3>
-              <p style={{ color: "#555" }}>
-                @theaudisclanjogja
-              </p>
-            </div>
-
-            <div style={{ marginBottom: "24px" }}>
-              <h3>Location</h3>
-              <p style={{ color: "#555" }}>
-                Sleman, Yogyakarta
-              </p>
-            </div>
-          </div>
-
           <div
             style={{
-              background: "#f8fafc",
-              padding: "36px",
+              background: "#ffffff",
+              padding: "35px",
               borderRadius: "18px",
+              boxShadow: "0 12px 30px rgba(0,0,0,.08)",
             }}
           >
-            <h2
+            <h3 style={{ color: "#D4AF37" }}>Email</h3>
+
+            <p>audisclanjogja@gmail.com</p>
+
+            <h3 style={{ color: "#D4AF37", marginTop: "30px" }}>
+              WhatsApp
+            </h3>
+
+            <p>+62 823-2271-6195</p>
+
+            <h3 style={{ color: "#D4AF37", marginTop: "30px" }}>
+              Instagram
+            </h3>
+
+            <a
+              href="https://www.instagram.com/audisclanjogja?igsh=MWd2OHQxaDJhaWRuNg=="
+              target="_blank"
+              rel="noreferrer"
+            >
+              @audisclanjogja
+            </a>
+
+            <h3 style={{ color: "#D4AF37", marginTop: "30px" }}>
+              LinkedIn
+            </h3>
+
+            <a
+              href="https://www.linkedin.com/company/audi%E2%80%99s-clan-jogja/"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Audi's Clan Jogja
+            </a>
+
+            <h3 style={{ color: "#D4AF37", marginTop: "30px" }}>
+              Address
+            </h3>
+
+            <p>
+              Jl. Tasura No.9,
+              <br />
+              Jenengan,
+              <br />
+              Maguwoharjo,
+              <br />
+              Depok,
+              <br />
+              Sleman,
+              <br />
+              DI Yogyakarta 55282
+            </p>
+
+            <div
               style={{
-                marginBottom: "24px",
+                marginTop: "30px",
               }}
             >
-              Send Message
-            </h2>
-
-            <input
-              placeholder="Full Name"
-              style={{
-                width: "100%",
-                padding: "16px",
-                marginBottom: "18px",
-                borderRadius: "10px",
-                border: "1px solid #ddd",
-              }}
-            />
-
-            <input
-              placeholder="Email Address"
-              style={{
-                width: "100%",
-                padding: "16px",
-                marginBottom: "18px",
-                borderRadius: "10px",
-                border: "1px solid #ddd",
-              }}
-            />
-
-            <textarea
-              rows="6"
-              placeholder="Your Message"
-              style={{
-                width: "100%",
-                padding: "16px",
-                borderRadius: "10px",
-                border: "1px solid #ddd",
-                resize: "vertical",
-              }}
-            />
-                        <button
-              style={{
-                width: "100%",
-                marginTop: "24px",
-                padding: "16px",
-                background: "#d4af37",
-                color: "#111827",
-                border: "none",
-                borderRadius: "10px",
-                fontWeight: "700",
-                fontSize: "16px",
-                cursor: "pointer",
-              }}
-            >
-              Send Message
-            </button>
+              <a
+                href="https://maps.app.goo.gl/F4suebiTHf5wVZRa9?g_st=iw"
+                target="_blank"
+                rel="noreferrer"
+                style={{
+                  background: "#D4AF37",
+                  color: "#111827",
+                  padding: "14px 24px",
+                  textDecoration: "none",
+                  borderRadius: "10px",
+                  fontWeight: "700",
+                }}
+              >
+                Open Google Maps
+              </a>
+            </div>
           </div>
-        </div>
-      </section>
-
-      <section
-        style={{
-          background: "#0f172a",
-          color: "#ffffff",
-          padding: "100px 40px",
-        }}
-      >
-        <div
-          style={{
-            maxWidth: "1000px",
-            margin: "0 auto",
-            textAlign: "center",
-          }}
-        >
-          <span
-            style={{
-              color: "#d4af37",
-              letterSpacing: "3px",
-              fontWeight: "700",
-            }}
-          >
-            START YOUR JOURNEY
-          </span>
-
-          <h2
-            style={{
-              fontSize: "48px",
-              marginTop: "20px",
-              marginBottom: "24px",
-            }}
-          >
-            Let's Create Valuable Property Investments Together
-          </h2>
-
-          <p
-            style={{
-              color: "#cbd5e1",
-              maxWidth: "720px",
-              margin: "0 auto",
-              lineHeight: "1.9",
-              fontSize: "20px",
-            }}
-          >
-            Audi's Clan is committed to helping property owners and
-            investors maximize asset value through professional hospitality,
-            management, and long-term investment strategies.
-          </p>
 
           <div
             style={{
-              marginTop: "50px",
+              background: "#111827",
+              color: "#ffffff",
+              borderRadius: "18px",
+              padding: "35px",
             }}
           >
-            <a
-              href="https://www.instagram.com/theaudisclanjogja/"
-              target="_blank"
-              rel="noopener noreferrer"
+            <h2>Turning Sites into Solutions.</h2>
+
+            <p
               style={{
-                display: "inline-block",
-                background: "#d4af37",
-                color: "#111827",
-                textDecoration: "none",
-                padding: "16px 34px",
-                borderRadius: "10px",
-                fontWeight: "700",
+                color: "#D1D5DB",
+                lineHeight: "1.9",
               }}
             >
-              Visit Our Instagram
-            </a>
+              Audi's Clan is an investment-driven property asset
+              management company specializing in hospitality,
+              commercial property, and long-term value creation.
+            </p>
+
+            <div
+              style={{
+                marginTop: "40px",
+              }}
+            >
+              <a
+                href="https://wa.me/6282322716195"
+                target="_blank"
+                rel="noreferrer"
+                style={{
+                  display: "inline-block",
+                  background: "#D4AF37",
+                  color: "#111827",
+                  padding: "16px 34px",
+                  textDecoration: "none",
+                  borderRadius: "10px",
+                  fontWeight: "700",
+                }}
+              >
+                Chat via WhatsApp
+              </a>
+            </div>
           </div>
         </div>
-      </section>
-    </>
+      </div>
+    </section>
   );
 }
