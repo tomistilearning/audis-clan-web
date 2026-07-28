@@ -12,7 +12,7 @@ linear-gradient(
 rgba(10,10,10,.55),
 rgba(10,10,10,.78)
 ),
-url(${office})
+url(${officeHero})
 `,
         backgroundSize: "cover",
         backgroundPosition: "center",
@@ -27,21 +27,22 @@ url(${office})
           margin: "0 auto",
           width: "100%",
           display: "flex",
-          alignItems: "center",
+          flexDirection: "column",
+          alignItems: "flex-start",,
         }}
       >
         <img
   src={logo}
   alt="Audi's Clan"
   style={{
-    width: "110px",
+    width: "130px",
     marginBottom: "32px",
   }}
 />
         <span
           style={{
             color: "#D4AF37",
-            letterSpacing: "4px",
+            letterSpacing: "5px",
             fontWeight: "700",
             textTransform: "uppercase",
           }}
@@ -52,11 +53,11 @@ url(${office})
         <h1
           style={{
             fontFamily: "Georgia",
-            fontSize: "82px",
+            fontSize: "clamp(48px,8vw,82px)",,
             lineHeight: "1.1",
             marginTop: "24px",
             marginBottom: "36px",
-            maxWidth: "820px",
+            maxWidth: "900px",
           }}
         >
           Investment-Driven
@@ -70,7 +71,7 @@ url(${office})
 
         <p
           style={{
-            maxWidth: "760px",
+            maxWidth: "720px",
             color: "#E5E7EB",
             lineHeight: "1.9",
             fontSize: "22px",
@@ -86,8 +87,8 @@ url(${office})
         <div
           style={{
             display: "flex",
-            gap: "20px",
-            marginTop: "50px",
+            gap: "24px",
+            marginTop: "68px",
             flexWrap: "wrap",
           }}
         >
@@ -97,9 +98,11 @@ url(${office})
               background: "#D4AF37",
               color: "#0A0A0A",
               textDecoration: "none",
-              padding: "16px 34px",
-              borderRadius: "10px",
+              padding: "18px 42px",
+              borderRadius: "14px",
               fontWeight: "700",
+              boxShadow: "0 14px 30px rgba(212,175,55,.35)",
+transition: ".3s",
             }}
           >
             Explore Portfolio
@@ -111,9 +114,14 @@ url(${office})
               border: "2px solid #D4AF37",
               color: "#D4AF37",
               textDecoration: "none",
-              padding: "16px 34px",
-              borderRadius: "10px",
+              padding: "18px 42px",
+              borderRadius: "14px",
               fontWeight: "700",
+              background: "rgba(255,255,255,.06)",
+backdropFilter: "blur(10px)",
+transition: ".3s",
+              boxShadow: "0 14px 30px rgba(212,175,55,.35)",
+transition: ".3s",
             }}
           >
             Contact Us
@@ -123,8 +131,8 @@ url(${office})
         <div
           style={{
             display: "flex",
-            gap: "60px",
-            marginTop: "80px",
+            gap: "32px",
+            marginTop: "90px",
             flexWrap: "wrap",
           }}
         >
@@ -132,7 +140,7 @@ url(${office})
             <h2
               style={{
                 color: "#D4AF37",
-                fontSize: "42px",
+                fontSize: "36px",
                 margin: 0,
               }}
             >
@@ -146,7 +154,7 @@ url(${office})
             <h2
               style={{
                 color: "#D4AF37",
-                fontSize: "42px",
+                fontSize: "36px",
                 margin: 0,
               }}
             >
@@ -160,7 +168,7 @@ url(${office})
             <h2
               style={{
                 color: "#D4AF37",
-                fontSize: "42px",
+                fontSize: "36px",
                 margin: 0,
               }}
             >
@@ -174,7 +182,7 @@ url(${office})
             <h2
               style={{
                 color: "#D4AF37",
-                fontSize: "42px",
+                fontSize: 36px",
                 margin: 0,
               }}
             >
@@ -188,7 +196,7 @@ url(${office})
             <h2
               style={{
                 color: "#D4AF37",
-                fontSize: "42px",
+                fontSize: "36px",
                 margin: 0,
               }}
             >
