@@ -1,28 +1,27 @@
-import { Link } from "react-router-dom";
-
 export default function Footer() {
+  const year = new Date().getFullYear();
+
   return (
     <footer
       style={{
-        background: "#0b1120",
-        color: "#ffffff",
-        padding: "80px 40px 30px",
+        background: "#0A0A0A",
+        color: "#F5F5DC",
+        padding: "70px 40px 30px",
       }}
     >
       <div
         style={{
-          maxWidth: "1200px",
+          maxWidth: "1280px",
           margin: "0 auto",
           display: "grid",
-          gridTemplateColumns:
-            "repeat(auto-fit,minmax(260px,1fr))",
-          gap: "50px",
+          gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))",
+          gap: "40px",
         }}
       >
         <div>
           <h2
             style={{
-              color: "#d4af37",
+              color: "#D4AF37",
               marginBottom: "18px",
             }}
           >
@@ -31,128 +30,118 @@ export default function Footer() {
 
           <p
             style={{
-              color: "#cbd5e1",
               lineHeight: "1.9",
+              color: "#D1D5DB",
             }}
           >
-            Property & Hospitality Asset Management.
-            We Manage, Sell, Rent, Revitalize and Care
-            to create sustainable long-term property value.
+            Turning Sites into Solutions.
+          </p>
+
+          <p
+            style={{
+              lineHeight: "1.9",
+              color: "#D1D5DB",
+              marginTop: "20px",
+            }}
+          >
+            Investment-driven property asset management specializing
+            in hospitality, commercial property, and sustainable
+            asset value creation.
           </p>
         </div>
 
         <div>
           <h3
             style={{
-              marginBottom: "18px",
-            }}
-          >
-            Quick Links
-          </h3>
-
-          <div
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              gap: "12px",
-            }}
-          >
-            <Link to="/">Home</Link>
-            <Link to="/about">About</Link>
-            <Link to="/services">Services</Link>
-            <Link to="/portfolio">Portfolio</Link>
-            <Link to="/contact">Contact</Link>
-          </div>
-        </div>
-
-        <div>
-          <h3
-            style={{
-              marginBottom: "18px",
-            }}
-          >
-            Our Services
-          </h3>
-
-          <div
-            style={{
-              display: "flex",
-              flexDirection: "column",
-              gap: "12px",
-            }}
-          >
-            <span>Manage</span>
-            <span>Sell</span>
-            <span>Rent</span>
-            <span>Revitalize</span>
-            <span>Care</span>
-          </div>
-        </div>
-                <div>
-          <h3
-            style={{
-              marginBottom: "18px",
+              color: "#D4AF37",
             }}
           >
             Contact
           </h3>
 
-          <div
+          <p>audisclanjogja@gmail.com</p>
+
+          <p>+62 823-2271-6195</p>
+
+          <p>
+            Jl. Tasura No.9,
+            <br />
+            Maguwoharjo,
+            <br />
+            Sleman,
+            <br />
+            DI Yogyakarta
+          </p>
+        </div>
+
+        <div>
+          <h3
             style={{
-              display: "flex",
-              flexDirection: "column",
-              gap: "12px",
-              color: "#cbd5e1",
-              lineHeight: "1.8",
+              color: "#D4AF37",
             }}
           >
-            <span>Sleman, Yogyakarta</span>
-            <span>info@audisclan.com</span>
+            Follow Us
+          </h3>
 
+          <p>
             <a
-              href="https://www.instagram.com/theaudisclanjogja/"
+              href="https://www.instagram.com/audisclanjogja?igsh=MWd2OHQxaDJhaWRuNg=="
               target="_blank"
-              rel="noopener noreferrer"
+              rel="noreferrer"
               style={{
-                color: "#d4af37",
+                color: "#F5F5DC",
+                textDecoration: "none",
               }}
             >
               Instagram
             </a>
-          </div>
+          </p>
+
+          <p>
+            <a
+              href="https://www.linkedin.com/company/audi%E2%80%99s-clan-jogja/"
+              target="_blank"
+              rel="noreferrer"
+              style={{
+                color: "#F5F5DC",
+                textDecoration: "none",
+              }}
+            >
+              LinkedIn
+            </a>
+          </p>
+
+          <p>
+            <a
+              href="https://maps.app.goo.gl/F4suebiTHf5wVZRa9?g_st=iw"
+              target="_blank"
+              rel="noreferrer"
+              style={{
+                color: "#F5F5DC",
+                textDecoration: "none",
+              }}
+            >
+              Google Maps
+            </a>
+          </p>
         </div>
       </div>
 
-      <div
+      <hr
         style={{
-          borderTop: "1px solid rgba(255,255,255,.1)",
-          marginTop: "60px",
-          paddingTop: "25px",
-          display: "flex",
-          justifyContent: "space-between",
-          alignItems: "center",
-          flexWrap: "wrap",
-          gap: "16px",
+          margin: "50px 0 25px",
+          borderColor: "#333",
+        }}
+      />
+
+      <p
+        style={{
+          textAlign: "center",
+          color: "#9CA3AF",
         }}
       >
-        <p
-          style={{
-            color: "#94a3b8",
-            margin: 0,
-          }}
-        >
-          © {new Date().getFullYear()} Audi's Clan. All Rights Reserved.
-        </p>
-
-        <p
-          style={{
-            color: "#94a3b8",
-            margin: 0,
-          }}
-        >
-          Property • Hospitality • Investment
-        </p>
-      </div>
+        © {year} Audi's Clan. All Rights Reserved.
+      </p>
     </footer>
   );
 }
