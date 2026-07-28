@@ -1,122 +1,100 @@
 import { Link } from "react-router-dom";
 
-export default function ServicesPreview() {
-  const services = [
-    {
-      title: "Manage",
-      description: "Professional hospitality and property management.",
-    },
-    {
-      title: "Sell",
-      description: "Strategic property sales with maximum investment value.",
-    },
-    {
-      title: "Rent",
-      description: "Optimize occupancy and rental performance.",
-    },
-    {
-      title: "Revitalize",
-      description: "Transform underperforming properties into premium assets.",
-    },
-    {
-      title: "Care",
-      description: "Long-term maintenance and asset quality management.",
-    },
-  ];
+const services = [
+  {
+    title: "MANAGE",
+    desc: "Institutional-grade property management with operational excellence, financial optimization, and premium hospitality standards.",
+  },
+  {
+    title: "SELL",
+    desc: "Data-driven divestment strategies and high-value asset liquidation to maximize investment returns.",
+  },
+  {
+    title: "RENT",
+    desc: "High-occupancy leasing frameworks and revenue-focused rental management for sustainable cash flow.",
+  },
+  {
+    title: "REVITALIZE",
+    desc: "Transforming distressed and underutilized properties into modern, profitable commercial and hospitality assets.",
+  },
+  {
+    title: "CARE",
+    desc: "Long-term asset preservation through preventive maintenance, facility management, and continuous quality control.",
+  },
+];
 
+export default function ServicesPreview() {
   return (
     <section
       style={{
-        background: "#f8fafc",
-        padding: "100px 40px",
+        padding: "110px 40px",
+        background: "#111827",
+        color: "#fff",
       }}
     >
       <div
         style={{
-          maxWidth: "1200px",
+          maxWidth: "1280px",
           margin: "0 auto",
         }}
       >
-        <div
+        <span
           style={{
-            textAlign: "center",
+            color: "#D4AF37",
+            fontWeight: "700",
+            letterSpacing: "3px",
+            textTransform: "uppercase",
+          }}
+        >
+          Core Capabilities
+        </span>
+
+        <h2
+          style={{
+            fontSize: "50px",
+            marginTop: "20px",
+            marginBottom: "20px",
+          }}
+        >
+          Five Core Execution Pillars
+        </h2>
+
+        <p
+          style={{
+            color: "#D1D5DB",
+            fontSize: "20px",
+            lineHeight: "1.8",
+            maxWidth: "820px",
             marginBottom: "60px",
           }}
         >
-          <span
-            style={{
-              color: "#d4af37",
-              letterSpacing: "3px",
-              fontWeight: "700",
-            }}
-          >
-            OUR SERVICES
-          </span>
-
-          <h2
-            style={{
-              fontSize: "46px",
-              marginTop: "20px",
-              marginBottom: "24px",
-              color: "#111827",
-            }}
-          >
-            Complete Property & Hospitality Solutions
-          </h2>
-
-          <p
-            style={{
-              maxWidth: "760px",
-              margin: "0 auto",
-              color: "#64748b",
-              lineHeight: "1.9",
-              fontSize: "20px",
-            }}
-          >
-            We provide end-to-end services for property owners and
-            investors, helping every asset achieve its maximum potential.
-          </p>
-        </div>
+          Audi's Clan delivers integrated asset management solutions
+          across hospitality and real estate through five strategic
+          execution pillars designed to maximize long-term asset value.
+        </p>
 
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit,minmax(240px,1fr))",
-            gap: "28px",
+            gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))",
+            gap: "30px",
           }}
         >
           {services.map((service) => (
             <div
               key={service.title}
               style={{
-                background: "#ffffff",
+                background: "#1F2937",
+                padding: "35px",
                 borderRadius: "18px",
-                padding: "32px",
-                boxShadow: "0 12px 30px rgba(0,0,0,.08)",
+                border: "1px solid rgba(212,175,55,.25)",
               }}
             >
-              <div
-                style={{
-                  width: "64px",
-                  height: "64px",
-                  borderRadius: "50%",
-                  background: "#d4af37",
-                  color: "#111827",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  fontWeight: "700",
-                  fontSize: "24px",
-                  marginBottom: "20px",
-                }}
-              >
-                {service.title.charAt(0)}
-              </div>
-
               <h3
                 style={{
-                  marginBottom: "16px",
-                  color: "#111827",
+                  color: "#D4AF37",
+                  fontSize: "30px",
+                  marginBottom: "18px",
                 }}
               >
                 {service.title}
@@ -124,26 +102,35 @@ export default function ServicesPreview() {
 
               <p
                 style={{
-                  color: "#64748b",
+                  color: "#D1D5DB",
                   lineHeight: "1.8",
-                  marginBottom: "24px",
                 }}
               >
-                {service.description}
+                {service.desc}
               </p>
-
-              <Link
-                to="/services"
-                style={{
-                  color: "#d4af37",
-                  fontWeight: "700",
-                  textDecoration: "none",
-                }}
-              >
-                Learn More →
-              </Link>
             </div>
           ))}
+        </div>
+
+        <div
+          style={{
+            marginTop: "60px",
+          }}
+        >
+          <Link
+            to="/services"
+            style={{
+              display: "inline-block",
+              background: "#D4AF37",
+              color: "#111827",
+              textDecoration: "none",
+              padding: "16px 34px",
+              borderRadius: "10px",
+              fontWeight: "700",
+            }}
+          >
+            View All Services
+          </Link>
         </div>
       </div>
     </section>
