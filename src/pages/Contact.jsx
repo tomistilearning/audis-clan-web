@@ -1,199 +1,250 @@
 export default function Contact() {
   return (
-    <section
-      style={{
-        padding: "120px 60px",
-        background: "#f8fafc",
-      }}
-    >
-      <div
+    <>
+      <section
         style={{
-          maxWidth: "1200px",
-          margin: "0 auto",
+          minHeight: "70vh",
+          display: "flex",
+          alignItems: "center",
+          backgroundImage:
+            "linear-gradient(rgba(15,23,42,.82), rgba(15,23,42,.82)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1800&q=80')",
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+          color: "#ffffff",
+          padding: "100px 40px",
         }}
       >
-        <h2
-          style={{
-            fontSize: "42px",
-            textAlign: "center",
-            marginBottom: "20px",
-          }}
-        >
-          Contact Us
-        </h2>
-
-        <p
-          style={{
-            textAlign: "center",
-            color: "#666",
-            maxWidth: "700px",
-            margin: "0 auto 60px",
-            lineHeight: "1.8",
-          }}
-        >
-          We'd love to hear from you. Whether you're looking for hospitality
-          management, property development, investment opportunities, or
-          strategic partnerships, our team is ready to help.
-        </p>
-
         <div
           style={{
-            display: "grid",
-            gridTemplateColumns: "repeat(auto-fit, minmax(380px, 1fr))",
-            gap: "40px",
+            maxWidth: "1200px",
+            margin: "0 auto",
+            width: "100%",
           }}
         >
-          {/* Contact Form */}
-          <div
+          <span
             style={{
-              background: "#ffffff",
-              padding: "40px",
-              borderRadius: "18px",
-              boxShadow: "0 10px 30px rgba(0,0,0,0.08)",
+              color: "#d4af37",
+              letterSpacing: "3px",
+              fontWeight: "700",
             }}
           >
-            <h3
+            CONTACT AUDI'S CLAN
+          </span>
+
+          <h1
+            style={{
+              fontSize: "64px",
+              marginTop: "20px",
+              marginBottom: "30px",
+              lineHeight: "1.1",
+              maxWidth: "760px",
+            }}
+          >
+            Let's Discuss Your Property
+          </h1>
+
+          <p
+            style={{
+              maxWidth: "720px",
+              fontSize: "21px",
+              lineHeight: "1.9",
+              color: "#d6dbe6",
+            }}
+          >
+            Whether you need hospitality management, investment advice,
+            or property revitalization, our team is ready to help.
+          </p>
+        </div>
+      </section>
+
+      <section
+        style={{
+          padding: "100px 40px",
+          background: "#ffffff",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "1200px",
+            margin: "0 auto",
+            display: "grid",
+            gridTemplateColumns:
+              "repeat(auto-fit,minmax(340px,1fr))",
+            gap: "50px",
+          }}
+        >
+          <div>
+            <h2
+              style={{
+                fontSize: "42px",
+                marginBottom: "30px",
+              }}
+            >
+              Contact Information
+            </h2>
+
+            <div style={{ marginBottom: "24px" }}>
+              <h3>Email</h3>
+              <p style={{ color: "#555" }}>
+                info@audisclan.com
+              </p>
+            </div>
+
+            <div style={{ marginBottom: "24px" }}>
+              <h3>Instagram</h3>
+              <p style={{ color: "#555" }}>
+                @theaudisclanjogja
+              </p>
+            </div>
+
+            <div style={{ marginBottom: "24px" }}>
+              <h3>Location</h3>
+              <p style={{ color: "#555" }}>
+                Sleman, Yogyakarta
+              </p>
+            </div>
+          </div>
+
+          <div
+            style={{
+              background: "#f8fafc",
+              padding: "36px",
+              borderRadius: "18px",
+            }}
+          >
+            <h2
               style={{
                 marginBottom: "24px",
               }}
             >
-              Send a Message
-            </h3>
+              Send Message
+            </h2>
 
             <input
-              type="text"
-              placeholder="Your Name"
+              placeholder="Full Name"
               style={{
                 width: "100%",
-                padding: "14px",
+                padding: "16px",
                 marginBottom: "18px",
-                borderRadius: "8px",
+                borderRadius: "10px",
                 border: "1px solid #ddd",
-                fontSize: "16px",
-                boxSizing: "border-box",
               }}
             />
 
             <input
-              type="email"
               placeholder="Email Address"
               style={{
                 width: "100%",
-                padding: "14px",
+                padding: "16px",
                 marginBottom: "18px",
-                borderRadius: "8px",
+                borderRadius: "10px",
                 border: "1px solid #ddd",
-                fontSize: "16px",
-                boxSizing: "border-box",
-              }}
-            />
-
-            <input
-              type="text"
-              placeholder="Subject"
-              style={{
-                width: "100%",
-                padding: "14px",
-                marginBottom: "18px",
-                borderRadius: "8px",
-                border: "1px solid #ddd",
-                fontSize: "16px",
-                boxSizing: "border-box",
               }}
             />
 
             <textarea
               rows="6"
-              placeholder="Write your message..."
-              style={{
-                width: "100%",
-                padding: "14px",
-                marginBottom: "24px",
-                borderRadius: "8px",
-                border: "1px solid #ddd",
-                fontSize: "16px",
-                resize: "vertical",
-                boxSizing: "border-box",
-              }}
-            />
-
-            <button
+              placeholder="Your Message"
               style={{
                 width: "100%",
                 padding: "16px",
-                background: "#1e293b",
-                color: "#ffffff",
+                borderRadius: "10px",
+                border: "1px solid #ddd",
+                resize: "vertical",
+              }}
+            />
+                        <button
+              style={{
+                width: "100%",
+                marginTop: "24px",
+                padding: "16px",
+                background: "#d4af37",
+                color: "#111827",
                 border: "none",
                 borderRadius: "10px",
+                fontWeight: "700",
                 fontSize: "16px",
-                fontWeight: "600",
                 cursor: "pointer",
               }}
             >
               Send Message
             </button>
           </div>
+        </div>
+      </section>
 
-          {/* Contact Information */}
-          <div
+      <section
+        style={{
+          background: "#0f172a",
+          color: "#ffffff",
+          padding: "100px 40px",
+        }}
+      >
+        <div
+          style={{
+            maxWidth: "1000px",
+            margin: "0 auto",
+            textAlign: "center",
+          }}
+        >
+          <span
             style={{
-              display: "flex",
-              flexDirection: "column",
-              gap: "24px",
+              color: "#d4af37",
+              letterSpacing: "3px",
+              fontWeight: "700",
             }}
           >
-            <div
+            START YOUR JOURNEY
+          </span>
+
+          <h2
+            style={{
+              fontSize: "48px",
+              marginTop: "20px",
+              marginBottom: "24px",
+            }}
+          >
+            Let's Create Valuable Property Investments Together
+          </h2>
+
+          <p
+            style={{
+              color: "#cbd5e1",
+              maxWidth: "720px",
+              margin: "0 auto",
+              lineHeight: "1.9",
+              fontSize: "20px",
+            }}
+          >
+            Audi's Clan is committed to helping property owners and
+            investors maximize asset value through professional hospitality,
+            management, and long-term investment strategies.
+          </p>
+
+          <div
+            style={{
+              marginTop: "50px",
+            }}
+          >
+            <a
+              href="https://www.instagram.com/theaudisclanjogja/"
+              target="_blank"
+              rel="noopener noreferrer"
               style={{
-                background: "#ffffff",
-                padding: "30px",
-                borderRadius: "18px",
-                boxShadow: "0 10px 30px rgba(0,0,0,0.08)",
+                display: "inline-block",
+                background: "#d4af37",
+                color: "#111827",
+                textDecoration: "none",
+                padding: "16px 34px",
+                borderRadius: "10px",
+                fontWeight: "700",
               }}
             >
-              <h3>Office Information</h3>
-
-              <p><strong>Company</strong><br />Audi's Clan</p>
-
-              <p><strong>Email</strong><br />info@audisclan.com</p>
-
-              <p><strong>Phone</strong><br />+62 xxx xxxx xxxx</p>
-
-              <p><strong>Business Hours</strong><br />Monday - Friday<br />08:00 - 17:00</p>
-            </div>
-
-            <div
-              style={{
-                background: "#1e293b",
-                color: "#ffffff",
-                padding: "30px",
-                borderRadius: "18px",
-              }}
-            >
-              <h3>Office Location</h3>
-
-              <p>
-                Jalan Example No. 123<br />
-                Indonesia
-              </p>
-
-              <div
-                style={{
-                  marginTop: "24px",
-                  height: "220px",
-                  background: "#334155",
-                  borderRadius: "12px",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                  fontSize: "18px",
-                }}
-              >
-                Google Maps Placeholder
-              </div>
-            </div>
+              Visit Our Instagram
+            </a>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
+    </>
   );
 }
