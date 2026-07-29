@@ -4,6 +4,7 @@ import logo from "../assets/images/logo-gold.png";
 export default function HeroSection() {
   return (
     <section
+      data-aos="fade-up"
       style={{
         minHeight: "100vh",
         display: "flex",
