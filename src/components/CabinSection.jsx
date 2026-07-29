@@ -19,8 +19,8 @@ export default function CabinSection() {
   return (
     <section
       style={{
-        padding: "110px 40px",
-        background: "#ffffff",
+        padding: "120px 40px",
+        background: "linear-gradient(180deg,#F8F6F1 0%,#FFFFFF 100%)",
       }}
     >
       <div
@@ -33,8 +33,9 @@ export default function CabinSection() {
           style={{
             color: "#D4AF37",
             fontWeight: "700",
-            letterSpacing: "3px",
+            letterSpacing: "4px",
             textTransform: "uppercase",
+            fontSize: "15px",
           }}
         >
           Cabin Collection
@@ -42,10 +43,12 @@ export default function CabinSection() {
 
         <h2
           style={{
-            fontSize: "48px",
+            fontSize: "clamp(38px,5vw,56px)",
             color: "#111827",
-            marginTop: "18px",
-            marginBottom: "20px",
+            marginTop: "20px",
+            marginBottom: "24px",
+            lineHeight: "1.15",
+            fontFamily: "Georgia",
           }}
         >
           Premium Cabin Destinations
@@ -55,9 +58,9 @@ export default function CabinSection() {
           style={{
             maxWidth: "760px",
             color: "#555",
-            lineHeight: "1.8",
-            fontSize: "19px",
-            marginBottom: "60px",
+            lineHeight: "1.9",
+            fontSize: "clamp(17px,2vw,20px)",
+            marginBottom: "70px",
           }}
         >
           Audi's Clan develops and manages premium cabin properties
@@ -69,39 +72,62 @@ export default function CabinSection() {
           style={{
             display: "grid",
             gridTemplateColumns: "repeat(auto-fit,minmax(340px,1fr))",
-            gap: "30px",
+            gap: "36px",
           }}
         >
           {cabins.map((item) => (
             <div
               key={item.title}
               style={{
-                background: "#fff",
-                borderRadius: "18px",
+                background: "#FFFFFF",
+                borderRadius: "22px",
                 overflow: "hidden",
-                boxShadow: "0 12px 30px rgba(0,0,0,.08)",
+                boxShadow: "0 20px 45px rgba(0,0,0,.12)",
+                border: "1px solid rgba(212,175,55,.15)",
               }}
             >
-              <img
-                src={item.image}
-                alt={item.title}
+              <div
                 style={{
-                  width: "100%",
-                  height: "260px",
-                  objectFit: "cover",
+                  position: "relative",
                 }}
-              />
+              >
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  style={{
+                    width: "100%",
+                    height: "280px",
+                    objectFit: "cover",
+                  }}
+                />
+
+                <div
+                  style={{
+                    position: "absolute",
+                    top: "18px",
+                    left: "18px",
+                    background: "#D4AF37",
+                    color: "#111827",
+                    padding: "8px 14px",
+                    borderRadius: "999px",
+                    fontSize: "13px",
+                    fontWeight: "700",
+                  }}
+                >
+                  Premium
+                </div>
+              </div>
 
               <div
                 style={{
-                  padding: "24px",
+                  padding: "28px",
                 }}
               >
                 <h3
                   style={{
-                    fontSize: "28px",
+                    fontSize: "30px",
                     color: "#111827",
-                    marginBottom: "12px",
+                    marginBottom: "14px",
                   }}
                 >
                   {item.title}
@@ -110,13 +136,25 @@ export default function CabinSection() {
                 <p
                   style={{
                     color: "#666",
-                    lineHeight: "1.8",
+                    lineHeight: "1.9",
+                    marginBottom: "24px",
                   }}
                 >
                   Modern architecture, strategic location, premium
                   facilities, and professional management for
                   hospitality excellence.
                 </p>
+
+                <Link
+                  to="/cabin"
+                  style={{
+                    color: "#D4AF37",
+                    fontWeight: "700",
+                    textDecoration: "none",
+                  }}
+                >
+                  Discover More →
+                </Link>
               </div>
             </div>
           ))}
@@ -124,7 +162,7 @@ export default function CabinSection() {
 
         <div
           style={{
-            marginTop: "55px",
+            marginTop: "70px",
             textAlign: "center",
           }}
         >
@@ -132,15 +170,18 @@ export default function CabinSection() {
             to="/cabin"
             style={{
               display: "inline-block",
-              padding: "16px 36px",
+              padding: "18px 42px",
               background: "#D4AF37",
               color: "#111827",
               textDecoration: "none",
-              borderRadius: "10px",
+              borderRadius: "14px",
               fontWeight: "700",
+              fontSize: "16px",
+              letterSpacing: ".5px",
+              boxShadow: "0 14px 35px rgba(212,175,55,.25)",
             }}
           >
-            Explore Cabin
+            Explore All Cabins →
           </Link>
         </div>
       </div>
