@@ -29,8 +29,8 @@ export default function GallerySection() {
   return (
     <section
       style={{
-        padding: "110px 40px",
-        background: "#111827",
+        padding: "120px 40px",
+        background: "linear-gradient(180deg,#111827 0%,#0A0A0A 100%)",
         color: "#fff",
       }}
     >
@@ -44,8 +44,9 @@ export default function GallerySection() {
           style={{
             color: "#D4AF37",
             fontWeight: "700",
-            letterSpacing: "3px",
+            letterSpacing: "4px",
             textTransform: "uppercase",
+            fontSize: "15px",
           }}
         >
           Gallery
@@ -53,9 +54,12 @@ export default function GallerySection() {
 
         <h2
           style={{
-            fontSize: "50px",
+            fontSize: "clamp(38px,5vw,56px)",
             marginTop: "20px",
-            marginBottom: "20px",
+            marginBottom: "24px",
+            color: "#F5F5DC",
+            lineHeight: "1.15",
+            fontFamily: "Georgia",
           }}
         >
           Our Properties & Team
@@ -65,9 +69,9 @@ export default function GallerySection() {
           style={{
             maxWidth: "760px",
             color: "#D1D5DB",
-            lineHeight: "1.8",
-            fontSize: "20px",
-            marginBottom: "60px",
+            lineHeight: "1.9",
+            fontSize: "clamp(17px,2vw,20px)",
+            marginBottom: "70px",
           }}
         >
           A glimpse into Audi's Clan portfolio, hospitality
@@ -79,7 +83,7 @@ export default function GallerySection() {
           style={{
             display: "grid",
             gridTemplateColumns: "repeat(auto-fit,minmax(320px,1fr))",
-            gap: "25px",
+            gap: "30px",
           }}
         >
           {gallery.map((item) => (
@@ -87,34 +91,71 @@ export default function GallerySection() {
               key={item.title}
               style={{
                 overflow: "hidden",
-                borderRadius: "18px",
-                background: "#1F2937",
+                borderRadius: "22px",
+                background: "#1A1A1A",
+                border: "1px solid rgba(212,175,55,.18)",
+                boxShadow: "0 20px 45px rgba(0,0,0,.35)",
               }}
             >
-              <img
-                src={item.image}
-                alt={item.title}
+              <div
                 style={{
-                  width: "100%",
-                  height: "260px",
-                  objectFit: "cover",
+                  position: "relative",
                 }}
-              />
+              >
+                <img
+                  src={item.image}
+                  alt={item.title}
+                  style={{
+                    width: "100%",
+                    height: "280px",
+                    objectFit: "cover",
+                  }}
+                />
+
+                <div
+                  style={{
+                    position: "absolute",
+                    top: "18px",
+                    right: "18px",
+                    background: "#D4AF37",
+                    color: "#111827",
+                    padding: "8px 14px",
+                    borderRadius: "999px",
+                    fontWeight: "700",
+                    fontSize: "13px",
+                  }}
+                >
+                  Featured
+                </div>
+              </div>
 
               <div
                 style={{
-                  padding: "20px",
+                  padding: "26px",
                 }}
               >
                 <h3
                   style={{
-                    color: "#F9FAFB",
-                    fontSize: "24px",
-                    margin: 0,
+                    color: "#F5F5DC",
+                    fontSize: "28px",
+                    marginTop: 0,
+                    marginBottom: "12px",
                   }}
                 >
                   {item.title}
                 </h3>
+
+                <p
+                  style={{
+                    color: "#D1D5DB",
+                    lineHeight: "1.8",
+                    margin: 0,
+                  }}
+                >
+                  Premium hospitality assets professionally managed to
+                  maximize operational performance and long-term
+                  investment value.
+                </p>
               </div>
             </div>
           ))}
