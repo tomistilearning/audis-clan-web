@@ -28,6 +28,7 @@ const gallery = [
 export default function GallerySection() {
   return (
     <section
+          data-aos="fade-up"
       style={{
         padding: "120px 40px",
         background: "linear-gradient(180deg,#111827 0%,#0A0A0A 100%)",
