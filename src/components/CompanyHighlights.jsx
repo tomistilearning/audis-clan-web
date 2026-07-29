@@ -28,6 +28,7 @@ const highlights = [
 export default function CompanyHighlights() {
   return (
     <section
+          data-aos="fade-left"
       style={{
         padding: "120px 40px",
         background: "linear-gradient(180deg,#F8F6F1 0%,#FFFFFF 100%)",
