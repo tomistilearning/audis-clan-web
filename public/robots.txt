@@ -1,0 +1,5 @@
+User-agent: *
+
+Allow: /
+
+Sitemap: https://audis-clan-web.vercel.app/sitemap.xml
