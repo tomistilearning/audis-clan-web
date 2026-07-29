@@ -54,7 +54,7 @@ url(${officeHero})
         <h1
           style={{
             fontFamily: "Georgia",
-            fontSize: "clamp(48px,8vw,82px)",
+            fontSize: "clamp(42px,7vw,88px)",
             lineHeight: "1.1",
             marginTop: "24px",
             marginBottom: "36px",
@@ -72,10 +72,11 @@ url(${officeHero})
 
         <p
           style={{
-            maxWidth: "720px",
-            color: "#E5E7EB",
-            lineHeight: "1.9",
-            fontSize: "22px",
+                   maxWidth: "760px",
+                   color: "#E5E7EB",
+                   lineHeight: "1.9",
+                   fontSize: "clamp(17px,2vw,22px)",
+                   fontWeight: "400",
           }}
         >
           Audi's Clan is a premier investment-driven property asset
@@ -88,9 +89,10 @@ url(${officeHero})
         <div
           style={{
             display: "flex",
-            gap: "24px",
-            marginTop: "68px",
+            gap: "20px",
+            marginTop: "60px",
             flexWrap: "wrap",
+            alignItems: "center",
           }}
         >
           <Link
@@ -138,9 +140,10 @@ url(${officeHero})
         <div
           style={{
             display: "flex",
-            gap: "32px",
-            marginTop: "90px",
+            gap: "40px",
+            marginTop: "72px",
             flexWrap: "wrap",
+            alignItems: "flex-start",
           }}
         >
           <div>
