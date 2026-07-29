@@ -26,6 +26,7 @@ const services = [
 export default function ServicesPreview() {
   return (
     <section
+          data-aos="zoom-in-up"
       style={{
         padding: "120px 40px",
         background: "linear-gradient(180deg,#121212 0%,#0A0A0A 100%)",
