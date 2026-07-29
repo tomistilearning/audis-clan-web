@@ -21,6 +21,7 @@ const members = [
 export default function TeamSection() {
   return (
     <section
+          data-aos="zoom-in"
       style={{
         background: "linear-gradient(180deg,#FFFFFF 0%,#F8F6F1 100%)",
         padding: "120px 40px",
