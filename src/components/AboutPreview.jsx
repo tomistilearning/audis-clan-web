@@ -23,6 +23,8 @@ export default function AboutPreview() {
           <img
             src="/images/office.jpg"
             alt="Audi's Clan Office"
+              loading="lazy"
+              decoding="async"
             style={{
               width: "100%",
               borderRadius: "22px",

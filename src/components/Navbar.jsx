@@ -25,10 +25,7 @@ export default function Navbar() {
     textDecoration: "none",
     fontWeight: 600,
     fontSize: "16px",
-    padding: "10px 0",
   });
-
-  const closeMenu = () => setMenuOpen(false);
 
   return (
     <header
@@ -44,11 +41,10 @@ export default function Navbar() {
         style={{
           maxWidth: "1280px",
           margin: "0 auto",
-          padding: "18px 24px",
+          padding: "18px 20px",
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
-          flexWrap: "wrap",
         }}
       >
         <Link
@@ -97,25 +93,38 @@ export default function Navbar() {
             {menuOpen && (
               <nav
                 style={{
-                  width: "100%",
+                  position: "absolute",
+                  top: "100%",
+                  left: 0,
+                  right: 0,
+                  background: "#111",
                   display: "flex",
                   flexDirection: "column",
-                  gap: "14px",
-                  marginTop: "20px",
+                  alignItems: "center",
+                  padding: "25px 0",
+                  gap: "20px",
                 }}
               >
-                <NavLink to="/" style={navLinkStyle} onClick={closeMenu}>
+                <NavLink
+                  to="/"
+                  style={navLinkStyle}
+                  onClick={() => setMenuOpen(false)}
+                >
                   Home
                 </NavLink>
 
-                <NavLink to="/about" style={navLinkStyle} onClick={closeMenu}>
+                <NavLink
+                  to="/about"
+                  style={navLinkStyle}
+                  onClick={() => setMenuOpen(false)}
+                >
                   About
                 </NavLink>
 
                 <NavLink
                   to="/services"
                   style={navLinkStyle}
-                  onClick={closeMenu}
+                  onClick={() => setMenuOpen(false)}
                 >
                   Services
                 </NavLink>
@@ -123,7 +132,7 @@ export default function Navbar() {
                 <NavLink
                   to="/portfolio"
                   style={navLinkStyle}
-                  onClick={closeMenu}
+                  onClick={() => setMenuOpen(false)}
                 >
                   Portfolio
                 </NavLink>
@@ -131,7 +140,7 @@ export default function Navbar() {
                 <NavLink
                   to="/contact"
                   style={navLinkStyle}
-                  onClick={closeMenu}
+                  onClick={() => setMenuOpen(false)}
                 >
                   Contact
                 </NavLink>
