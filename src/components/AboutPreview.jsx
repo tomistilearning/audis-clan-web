@@ -3,6 +3,7 @@ import { Link } from "react-router-dom";
 export default function AboutPreview() {
   return (
     <section
+      data-aos="fade-up"
       style={{
         padding: "120px 40px",
         background: "linear-gradient(180deg,#0A0A0A 0%,#121212 100%)",
