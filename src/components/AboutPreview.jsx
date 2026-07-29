@@ -4,8 +4,8 @@ export default function AboutPreview() {
   return (
     <section
       style={{
-        padding: "100px 40px",
-        background: "#F8F6F1",
+        padding: "120px 40px",
+        background: "linear-gradient(180deg,#0A0A0A 0%,#121212 100%)",
       }}
     >
       <div
@@ -14,7 +14,7 @@ export default function AboutPreview() {
           margin: "0 auto",
           display: "grid",
           gridTemplateColumns: "1fr 1fr",
-          gap: "60px",
+          gap: "80px",
           alignItems: "center",
         }}
       >
@@ -24,9 +24,9 @@ export default function AboutPreview() {
             alt="Audi's Clan Office"
             style={{
               width: "100%",
-              borderRadius: "18px",
+              borderRadius: "22px",
               objectFit: "cover",
-              boxShadow: "0 20px 40px rgba(0,0,0,.15)",
+              boxShadow: "0 30px 60px rgba(0,0,0,.35)",
             }}
           />
         </div>
@@ -35,9 +35,10 @@ export default function AboutPreview() {
           <span
             style={{
               color: "#D4AF37",
-              letterSpacing: "3px",
+              letterSpacing: "4px",
               fontWeight: "700",
               textTransform: "uppercase",
+              fontSize: "15px",
             }}
           >
             About Audi's Clan
@@ -45,11 +46,12 @@ export default function AboutPreview() {
 
           <h2
             style={{
-              fontSize: "48px",
-              color: "#111827",
-              marginTop: "18px",
-              marginBottom: "24px",
-              lineHeight: "1.2",
+              fontSize: "clamp(38px,5vw,56px)",
+              color: "#F5F5DC",
+              marginTop: "20px",
+              marginBottom: "28px",
+              lineHeight: "1.15",
+              fontFamily: "Georgia",
             }}
           >
             Investment-Driven Property Asset Management
@@ -57,10 +59,11 @@ export default function AboutPreview() {
 
           <p
             style={{
-              color: "#555",
-              fontSize: "18px",
+              color: "#D1D5DB",
+              fontSize: "clamp(17px,2vw,20px)",
               lineHeight: "1.9",
-              marginBottom: "20px",
+              maxWidth: "760px",
+              marginBottom: "22px",
             }}
           >
             Audi's Clan is a premier, investment-driven property asset
@@ -70,10 +73,11 @@ export default function AboutPreview() {
 
           <p
             style={{
-              color: "#555",
-              fontSize: "18px",
+              color: "#D1D5DB",
+              fontSize: "clamp(17px,2vw,20px)",
               lineHeight: "1.9",
-              marginBottom: "20px",
+              maxWidth: "760px",
+              marginBottom: "22px",
             }}
           >
             Operating with the precision and strategic foresight of a
@@ -85,10 +89,11 @@ export default function AboutPreview() {
 
           <p
             style={{
-              color: "#555",
-              fontSize: "18px",
+              color: "#D1D5DB",
+              fontSize: "clamp(17px,2vw,20px)",
               lineHeight: "1.9",
-              marginBottom: "35px",
+              maxWidth: "760px",
+              marginBottom: "40px",
             }}
           >
             We bridge the gap between underutilized real estate and
@@ -103,12 +108,16 @@ export default function AboutPreview() {
               background: "#D4AF37",
               color: "#111827",
               textDecoration: "none",
-              padding: "16px 32px",
-              borderRadius: "10px",
+              padding: "18px 42px",
+              borderRadius: "14px",
               fontWeight: "700",
+              fontSize: "16px",
+              letterSpacing: ".5px",
+              transition: "all .35s ease",
+              boxShadow: "0 14px 35px rgba(212,175,55,.25)",
             }}
           >
-            Learn More
+            Learn More →
           </Link>
         </div>
       </div>
