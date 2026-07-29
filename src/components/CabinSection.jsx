@@ -18,6 +18,7 @@ const cabins = [
 export default function CabinSection() {
   return (
     <section
+          data-aos="fade-up"
       style={{
         padding: "120px 40px",
         background: "linear-gradient(180deg,#F8F6F1 0%,#FFFFFF 100%)",
