@@ -3,6 +3,7 @@ export default function Footer() {
 
   return (
     <footer
+          data-aos="fade-up"
       style={{
         background: "linear-gradient(180deg,#111827 0%,#050505 100%)",
         color: "#F5F5DC",
