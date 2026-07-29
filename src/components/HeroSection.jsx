@@ -102,31 +102,37 @@ url(${officeHero})
               padding: "18px 42px",
               borderRadius: "14px",
               fontWeight: "700",
-              boxShadow: "0 14px 30px rgba(212,175,55,.35)",
-transition: ".3s",
+               fontSize: "17px",
+               letterSpacing: ".5px",
+               transition: "all .35s ease",
+               boxShadow: "0 14px 35px rgba(212,175,55,.35)",
+               display: "inline-flex",
+               alignItems: "center",
+               justifyContent: "center",
             }}
           >
-            Explore Portfolio
+            Explore Portfolio →
           </Link>
 
-          <Link
-            to="/contact"
-            style={{
-              border: "2px solid #D4AF37",
-              color: "#D4AF37",
-              textDecoration: "none",
-              padding: "18px 42px",
-              borderRadius: "14px",
-              fontWeight: "700",
-              background: "rgba(255,255,255,.06)",
-backdropFilter: "blur(10px)",
-transition: ".3s",
-              boxShadow: "0 14px 30px rgba(212,175,55,.35)",
-transition: ".3s",
-            }}
-          >
-            Contact Us
-          </Link>
+<Link
+  to="/contact"
+  style={{
+    border: "2px solid #D4AF37",
+    color: "#D4AF37",
+    textDecoration: "none",
+    padding: "18px 42px",
+    borderRadius: "14px",
+    fontWeight: "700",
+    fontSize: "17px",
+    letterSpacing: ".5px",
+    transition: "all .35s ease",
+    display: "inline-flex",
+    alignItems: "center",
+    justifyContent: "center",
+  }}
+>
+  Let's Talk
+</Link>
         </div>
 
         <div
