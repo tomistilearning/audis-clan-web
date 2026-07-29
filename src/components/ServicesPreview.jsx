@@ -27,8 +27,8 @@ export default function ServicesPreview() {
   return (
     <section
       style={{
-        padding: "110px 40px",
-        background: "#111827",
+        padding: "120px 40px",
+        background: "linear-gradient(180deg,#121212 0%,#0A0A0A 100%)",
         color: "#fff",
       }}
     >
@@ -42,8 +42,9 @@ export default function ServicesPreview() {
           style={{
             color: "#D4AF37",
             fontWeight: "700",
-            letterSpacing: "3px",
+            letterSpacing: "4px",
             textTransform: "uppercase",
+            fontSize: "15px",
           }}
         >
           Core Capabilities
@@ -51,9 +52,12 @@ export default function ServicesPreview() {
 
         <h2
           style={{
-            fontSize: "50px",
+            fontSize: "clamp(38px,5vw,56px)",
             marginTop: "20px",
-            marginBottom: "20px",
+            marginBottom: "24px",
+            color: "#F5F5DC",
+            lineHeight: "1.15",
+            fontFamily: "Georgia",
           }}
         >
           Five Core Execution Pillars
@@ -62,10 +66,10 @@ export default function ServicesPreview() {
         <p
           style={{
             color: "#D1D5DB",
-            fontSize: "20px",
-            lineHeight: "1.8",
+            fontSize: "clamp(17px,2vw,20px)",
+            lineHeight: "1.9",
             maxWidth: "820px",
-            marginBottom: "60px",
+            marginBottom: "70px",
           }}
         >
           Audi's Clan delivers integrated asset management solutions
@@ -76,20 +80,38 @@ export default function ServicesPreview() {
         <div
           style={{
             display: "grid",
-            gridTemplateColumns: "repeat(auto-fit,minmax(260px,1fr))",
-            gap: "30px",
+            gridTemplateColumns: "repeat(auto-fit,minmax(280px,1fr))",
+            gap: "32px",
           }}
         >
           {services.map((service) => (
             <div
               key={service.title}
               style={{
-                background: "#1F2937",
-                padding: "35px",
-                borderRadius: "18px",
+                background: "#1A1A1A",
+                padding: "38px",
+                borderRadius: "22px",
                 border: "1px solid rgba(212,175,55,.25)",
+                boxShadow: "0 18px 40px rgba(0,0,0,.35)",
+                transition: "all .35s ease",
               }}
             >
+              <div
+                style={{
+                  width: "60px",
+                  height: "60px",
+                  borderRadius: "16px",
+                  background: "rgba(212,175,55,.12)",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                  marginBottom: "24px",
+                  fontSize: "24px",
+                }}
+              >
+                ★
+              </div>
+
               <h3
                 style={{
                   color: "#D4AF37",
@@ -103,7 +125,8 @@ export default function ServicesPreview() {
               <p
                 style={{
                   color: "#D1D5DB",
-                  lineHeight: "1.8",
+                  lineHeight: "1.9",
+                  fontSize: "16px",
                 }}
               >
                 {service.desc}
@@ -114,7 +137,7 @@ export default function ServicesPreview() {
 
         <div
           style={{
-            marginTop: "60px",
+            marginTop: "70px",
           }}
         >
           <Link
@@ -124,12 +147,16 @@ export default function ServicesPreview() {
               background: "#D4AF37",
               color: "#111827",
               textDecoration: "none",
-              padding: "16px 34px",
-              borderRadius: "10px",
+              padding: "18px 42px",
+              borderRadius: "14px",
               fontWeight: "700",
+              fontSize: "16px",
+              letterSpacing: ".5px",
+              boxShadow: "0 14px 35px rgba(212,175,55,.25)",
+              transition: "all .35s ease",
             }}
           >
-            View All Services
+            View All Services →
           </Link>
         </div>
       </div>
