@@ -22,8 +22,8 @@ export default function TeamSection() {
   return (
     <section
       style={{
-        background: "#ffffff",
-        padding: "110px 40px",
+        background: "linear-gradient(180deg,#FFFFFF 0%,#F8F6F1 100%)",
+        padding: "120px 40px",
       }}
     >
       <div
@@ -35,9 +35,10 @@ export default function TeamSection() {
         <span
           style={{
             color: "#D4AF37",
-            letterSpacing: "3px",
+            letterSpacing: "4px",
             fontWeight: "700",
             textTransform: "uppercase",
+            fontSize: "15px",
           }}
         >
           Leadership
@@ -45,10 +46,12 @@ export default function TeamSection() {
 
         <h2
           style={{
-            fontSize: "50px",
+            fontSize: "clamp(38px,5vw,56px)",
             color: "#111827",
             marginTop: "20px",
-            marginBottom: "20px",
+            marginBottom: "24px",
+            lineHeight: "1.15",
+            fontFamily: "Georgia",
           }}
         >
           Meet The Team Behind Audi's Clan
@@ -59,8 +62,8 @@ export default function TeamSection() {
             maxWidth: "820px",
             color: "#555",
             lineHeight: "1.9",
-            fontSize: "20px",
-            marginBottom: "60px",
+            fontSize: "clamp(17px,2vw,20px)",
+            marginBottom: "70px",
           }}
         >
           Audi's Clan is driven by a multidisciplinary team with
@@ -72,17 +75,18 @@ export default function TeamSection() {
           style={{
             display: "grid",
             gridTemplateColumns: "repeat(auto-fit,minmax(320px,1fr))",
-            gap: "30px",
+            gap: "36px",
           }}
         >
           {members.map((member) => (
             <div
               key={member.name}
               style={{
-                background: "#F8F6F1",
-                borderRadius: "18px",
+                background: "#FFFFFF",
+                borderRadius: "22px",
                 overflow: "hidden",
-                boxShadow: "0 12px 30px rgba(0,0,0,.08)",
+                border: "1px solid rgba(212,175,55,.18)",
+                boxShadow: "0 20px 45px rgba(0,0,0,.10)",
               }}
             >
               <img
@@ -90,21 +94,36 @@ export default function TeamSection() {
                 alt={member.name}
                 style={{
                   width: "100%",
-                  height: "360px",
+                  height: "380px",
                   objectFit: "cover",
                 }}
               />
 
               <div
                 style={{
-                  padding: "28px",
+                  padding: "30px",
                 }}
               >
+                <span
+                  style={{
+                    display: "inline-block",
+                    background: "rgba(212,175,55,.12)",
+                    color: "#D4AF37",
+                    padding: "6px 14px",
+                    borderRadius: "999px",
+                    fontSize: "13px",
+                    fontWeight: "700",
+                    marginBottom: "18px",
+                  }}
+                >
+                  Leadership
+                </span>
+
                 <h3
                   style={{
-                    marginBottom: "10px",
+                    margin: "0 0 12px",
                     color: "#111827",
-                    fontSize: "28px",
+                    fontSize: "30px",
                   }}
                 >
                   {member.name}
@@ -112,12 +131,22 @@ export default function TeamSection() {
 
                 <p
                   style={{
-                    color: "#D4AF37",
-                    fontWeight: "700",
+                    color: "#666",
+                    lineHeight: "1.8",
+                    marginBottom: "24px",
                   }}
                 >
                   {member.role}
                 </p>
+
+                <span
+                  style={{
+                    color: "#D4AF37",
+                    fontWeight: "700",
+                  }}
+                >
+                  View Profile →
+                </span>
               </div>
             </div>
           ))}
@@ -126,7 +155,7 @@ export default function TeamSection() {
         <div
           style={{
             textAlign: "center",
-            marginTop: "55px",
+            marginTop: "70px",
           }}
         >
           <Link
@@ -134,14 +163,16 @@ export default function TeamSection() {
             style={{
               display: "inline-block",
               background: "#111827",
-              color: "#fff",
-              padding: "16px 36px",
+              color: "#FFFFFF",
+              padding: "18px 42px",
               textDecoration: "none",
-              borderRadius: "10px",
+              borderRadius: "14px",
               fontWeight: "700",
+              letterSpacing: ".5px",
+              boxShadow: "0 14px 35px rgba(17,24,39,.25)",
             }}
           >
-            Learn More About Us
+            Meet Our Team →
           </Link>
         </div>
       </div>
