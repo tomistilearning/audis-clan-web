@@ -1,6 +1,24 @@
+import { useState, useEffect } from "react";
 import { Link, NavLink } from "react-router-dom";
 
 export default function Navbar() {
+  const [mobile, setMobile] = useState(window.innerWidth <= 768);
+const [menuOpen, setMenuOpen] = useState(false);
+
+useEffect(() => {
+  const handleResize = () => {
+    const isMobile = window.innerWidth <= 768;
+    setMobile(isMobile);
+
+    if (!isMobile) {
+      setMenuOpen(false);
+    }
+  };
+
+  window.addEventListener("resize", handleResize);
+
+  return () => window.removeEventListener("resize", handleResize);
+}, []);
   const navLinkStyle = ({ isActive }) => ({
     color: isActive ? "#D4AF37" : "#F5F5DC",
     textDecoration: "none",
@@ -26,7 +44,7 @@ export default function Navbar() {
           display: "flex",
           justifyContent: "space-between",
           alignItems: "center",
-          flexWrap: "wrap",
+          flexWrap: mobile ? "wrap" : "nowrap",
           gap: "20px",
         }}
       >
@@ -59,11 +77,74 @@ export default function Navbar() {
         </Link>
 
         <nav
-          style={{
-            display: "flex",
-            gap: "28px",
-            flexWrap: "wrap",
-          }}
+          <>
+  {mobile && (
+    <button
+      onClick={() => setMenuOpen(!menuOpen)}
+      style={{
+        background: "transparent",
+        border: "none",
+        color: "#D4AF37",
+        fontSize: "30px",
+        cursor: "pointer",
+      }}
+    >
+      ☰
+    </button>
+  )}
+
+  {(!mobile || menuOpen) && (
+    <nav
+      style={{
+        display: "flex",
+        flexDirection: mobile ? "column" : "row",
+        width: mobile ? "100%" : "auto",
+        gap: "28px",
+        marginTop: mobile ? "20px" : 0,
+      }}
+    >
+      <NavLink
+        to="/"
+        style={navLinkStyle}
+        onClick={() => setMenuOpen(false)}
+      >
+        Home
+      </NavLink>
+
+      <NavLink
+        to="/about"
+        style={navLinkStyle}
+        onClick={() => setMenuOpen(false)}
+      >
+        About
+      </NavLink>
+
+      <NavLink
+        to="/services"
+        style={navLinkStyle}
+        onClick={() => setMenuOpen(false)}
+      >
+        Services
+      </NavLink>
+
+      <NavLink
+        to="/portfolio"
+        style={navLinkStyle}
+        onClick={() => setMenuOpen(false)}
+      >
+        Portfolio
+      </NavLink>
+
+      <NavLink
+        to="/contact"
+        style={navLinkStyle}
+        onClick={() => setMenuOpen(false)}
+      >
+        Contact
+      </NavLink>
+    </nav>
+  )}
+</>
         >
           <NavLink to="/" style={navLinkStyle}>
             Home
