@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import officeImage from "../assets/images/office-1.jpg";
 
 export default function AboutPreview() {
   return (
@@ -21,7 +22,7 @@ export default function AboutPreview() {
       >
         <div>
           <img
-            src="/images/office.jpg"
+            src={officeImage}
             alt="Audi's Clan Office"
               loading="lazy"
               decoding="async"

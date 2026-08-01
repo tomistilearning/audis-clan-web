@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import officeHero from "../assets/images/office-1.jpg";
+import officeHero from "../assets/images/office-1-compressed.jpg";
 import logo from "../assets/images/logo-gold.png";
 export default function HeroSection() {
   return (

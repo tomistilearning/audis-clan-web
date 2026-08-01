@@ -11,11 +11,13 @@ import App from "./App";
 function Root() {
   useEffect(() => {
     AOS.init({
-      duration: 900,
-      easing: "ease-out-cubic",
-      once: true,
-      offset: 80,
-    });
+  duration: 1000,
+  easing: "ease-out-cubic",
+  once: true,
+  offset: 120,
+  mirror: false,
+  anchorPlacement: "top-bottom",
+});
   }, []);
 
   return (

@@ -1,3 +1,4 @@
+import whoWeAreImage from "../assets/images/1782436460421.jpg";
 export default function About() {
   const values = [
     {
@@ -139,8 +140,7 @@ export default function About() {
               style={{
                 height: "460px",
                 borderRadius: "22px",
-                backgroundImage:
-                  "url('https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1200&q=80')",
+               backgroundImage: `url(${whoWeAreImage})`,
                 backgroundSize: "cover",
                 backgroundPosition: "center",
                 boxShadow: "0 25px 60px rgba(0,0,0,.18)",

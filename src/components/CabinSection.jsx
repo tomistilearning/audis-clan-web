@@ -1,17 +1,21 @@
 import { Link } from "react-router-dom";
 
+import cabin1 from "../assets/images/1782437191001.jpg";
+import cabin2 from "../assets/images/1782435978179.jpg";
+import cabin3 from "../assets/images/1782436105275.jpg";
+
 const cabins = [
   {
     title: "Premium Cabin Experience",
-    image: "/images/cabin1.jpg",
+    image: cabin1,
   },
   {
     title: "Nature Escape Cabin",
-    image: "/images/cabin2.jpg",
+    image: cabin2,
   },
   {
     title: "Luxury Forest Cabin",
-    image: "/images/cabin3.jpg",
+    image: cabin3,
   },
 ];
 
