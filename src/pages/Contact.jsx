@@ -83,7 +83,6 @@ export default function Contact() {
     type: "error",
     message: err?.text || err?.message || "Failed to send message.",
   });
-}
     } finally {
       setLoading(false);
     }
