@@ -1,26 +1,32 @@
+import premiumCabin from "../assets/images/1782436143261.jpg";
+import luxuryHomestay from "../assets/images/luxury-homestay.jpg";
+import office1 from "../assets/images/office-1.jpg";
+import professionalTeam from "../assets/images/3D6823CB-83B8-4447-9701-E96935D6C1F2.png";
+import hospitalityInvestment from "../assets/images/Brown Modern Minimalist Customer Testimonial Instagram Post (2).png";
+import managedProperty from "../assets/images/1782436360727.jpg";
 const gallery = [
   {
-    image: "/images/office.jpg",
+    image: office1,
     title: "Audi's Clan Office",
   },
   {
-    image: "/images/team.jpg",
+    image: professionalTeam,
     title: "Professional Team",
   },
   {
-    image: "/images/cabin1.jpg",
+    image: premiumCabin,
     title: "Premium Cabin",
   },
   {
-    image: "/images/homestay1.jpg",
+    image: luxuryHomestay,
     title: "Luxury Homestay",
   },
   {
-    image: "/images/cabin2.jpg",
+    image: hospitalityInvestment,
     title: "Hospitality Investment",
   },
   {
-    image: "/images/homestay2.jpg",
+    image: managedProperty,
     title: "Managed Property",
   },
 ];
