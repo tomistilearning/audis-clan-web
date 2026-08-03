@@ -1,9 +1,9 @@
 import { Link } from "react-router-dom";
 import premiumCabin from "../assets/images/1782436143261.jpg";
-import luxuryHomestay from "../assets/images/TESTI HOMESTAY 2.png";
+import luxuryHomestay from "../assets/images/luxury-homestay.jpg";
 import office1 from "../assets/images/office-1.jpg";
 import professionalTeam from "../assets/images/3D6823CB-83B8-4447-9701-E96935D6C1F2.png";
-import hospitalityInvestment from "../assets/images/TESTI CABIN CUY.png";
+import hospitalityInvestment from "../assets/images/Brown Modern Minimalist Customer Testimonial Instagram Post (2)";
 import managedProperty from "../assets/images/1782436360727.jpg";
 
 export default function Portfolio() {
