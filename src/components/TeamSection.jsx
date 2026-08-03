@@ -1,20 +1,17 @@
 import { Link } from "react-router-dom";
+import teamPhoto from "../assets/images/3D6823CB-83B8-4447-9701-E96935D6C1F2.png";
+import officePhoto from "../assets/images/office-1.jpg";
 
 const members = [
   {
     name: "Leadership Team",
     role: "Audi's Clan",
-    image: "/images/team1.jpg",
+    image: teamPhoto,
   },
   {
     name: "Professional Management",
     role: "Property & Hospitality",
-    image: "/images/team2.jpg",
-  },
-  {
-    name: "Operational Excellence",
-    role: "Investment Driven",
-    image: "/images/team3.jpg",
+    image: officePhoto,
   },
 ];
 
