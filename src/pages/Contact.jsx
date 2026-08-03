@@ -72,12 +72,18 @@ export default function Contact() {
         message: "",
       });
     } catch (err) {
-      console.log(err);
+  console.error("EMAILJS ERROR");
+  console.error(err);
+  console.error("status:", err?.status);
+  console.error("text:", err?.text);
 
-      setStatus({
-        type: "error",
-        message: "Failed to send message.",
-      });
+  alert(JSON.stringify(err));
+
+  setStatus({
+    type: "error",
+    message: err?.text || err?.message || "Failed to send message.",
+  });
+}
     } finally {
       setLoading(false);
     }
